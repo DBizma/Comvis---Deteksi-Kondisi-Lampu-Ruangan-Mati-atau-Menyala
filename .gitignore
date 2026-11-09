@@ -1,0 +1,17 @@
+# Raw Dataset (unduhan dari Google Drive, tidak dikomit ke Git)
+**/Data/Data Primer/
+*.heic
+*.HEIC
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.virtual_documents/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
