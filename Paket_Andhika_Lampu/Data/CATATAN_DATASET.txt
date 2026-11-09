@@ -1,0 +1,20 @@
+CATATAN DATASET - Data/Data Primer/
+Sumber: unduhan folder Google Drive "Comvis Proyek/Data Primer" tanggal 8 Nov 2026
+(https://drive.google.com/drive/folders/1ntysHd5jeCRyKiQ3kgY68Vfy2vmXCvNY).
+File foto TIDAK diubah isinya (byte sama dengan Drive). Yang dirapikan hanya letak foldernya:
+
+1. Andika-Foto/kelas_3_sore: 40 foto sore 5 Nov dipilah ke subfolder berdasarkan jam
+   161930-162015 tutup_mati, 162047-162117 buka_mati, 162138-162209 buka_menyala, 162240-162305 tutup_menyala.
+2. Ajel-Foto/kelas_2_siang: IMG_4799-4808 (lampu menyala) dipindah dari buka_mati ke buka_menyala.
+3. Tidak disertakan:
+   - 50 file di root Andika-Foto/kelas_1_pagi dan 50 di root Andika-Foto/kelas_2_siang
+     (duplikat persis foto di subfolder/closeup, dicek dengan CRC + ukuran file).
+   - Andika-Foto/kelas_3_sore/_arsip_sore_lama_29okt (30 foto sore lama, sudah diganti foto ulang 5 Nov).
+
+Jumlah per anggota:
+- Bisma  : pagi 40, siang 40, sore 40, close-up 20 (10 pagi + 10 siang), pengecoh 12 = 152
+- Andhika: pagi 40, siang 40, sore 40, close-up 20 (10 pagi + 10 siang)               = 140
+- Ajel   : pagi 40, siang 40, sore 40, close-up 10                                    = 130
+Total 422 foto + 2 file di root (BACA DULU, Daftar Ruang per Folder) + 1 foto dokumentasi.
+Foto pengecoh dilabel mati/menyala biasa (bukan kelas ketiga) dan kemungkinan tidak dipakai.
+Foto iPhone Ajel berisi GPS di EXIF: jangan dipublikasikan sebelum lewat preprocess.py (EXIF dibuang).
