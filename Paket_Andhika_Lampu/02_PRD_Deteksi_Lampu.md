@@ -25,7 +25,7 @@ Cove light/lampu dekoratif, lampu ruang sebelah (lewat kaca), dan lampu koridor 
 
 ## 4. Data
 
-- **Sumber:** data primer, difoto sendiri di Gedung F FILKOM UB pada jam kerja (24 Okt, 29 Okt, 4–5 Nov 2026). Ruang pagi: 3.14 (Bisma, Ajel) dan 3.17 (Andhika); ruang siang/sore masih dicatat di `ruang.csv`.
+- **Sumber:** data primer, difoto sendiri di Gedung F FILKOM UB pada jam kerja (24 Okt, 29 Okt, 4–5 Nov 2026). Ruang per sesi dicatat di `ruang.csv`: 3.14 (Bisma pagi dan sore, Ajel siang), 3.17 (Andhika pagi dan siang), 3.12 (Ajel pagi dan sore), 3.15 (Bisma siang), 4.13 (Andhika sore).
 - **Skenario per sesi (40 foto):** tirai buka/tutup × lampu mati/menyala × 5 titik × 2 foto. Tiap orang 3 sesi (pagi, siang, sore) + 10 close-up lampu (pagi).
 - **Target:** 130 foto per orang, ±390–410 total. Status 5 Nov: semua sesi sudah difoto; sisa beres-beres folder (foto sore baru Andhika belum dipilah, 10 foto siang Ajel salah folder).
 - **Kamera:** Galaxy S23 Ultra (JPG 4000×2252), Galaxy A17 (HEIC), iPhone 15 (HEIC, ada GPS → wajib dibuang).
@@ -92,7 +92,7 @@ Akuisisi data tetap dikerjakan bertiga. Semua anggota wajib memahami seluruh pip
 | Risiko | Penanganan |
 | --- | --- |
 | Cahaya matahari membuat foto lampu mati terlihat terang | fitur berbasis blob sangat terang di ROI plafon, bukan kecerahan global; analisis terpisah per tirai |
-| Hanya sedikit ruang (3.13, 3.14, 3.17) | split per ruang/orang, sebutkan keterbatasan generalisasi di laporan |
+| Hanya sedikit ruang (3.12, 3.14, 3.15, 3.17, 4.13) | split per ruang/orang, sebutkan keterbatasan generalisasi di laporan |
 | Kamera dan resolusi berbeda | resize seragam; kamera bisa dipakai sebagai faktor analisis |
 | Foto salah folder / duplikat | `preprocess.py` lewati duplikat (md5); cek "10 foto per folder" sebelum lanjut |
 | Data pribadi (GPS) | EXIF dibuang sebelum dataset publik |

@@ -36,7 +36,7 @@ Tantangannya bukan sekadar *"foto terang = lampu nyala"*. Saat tirai dibuka sian
 ## 4. Data
 
 - **Sumber:** Data primer, difoto langsung di Gedung F FILKOM UB pada jam kerja (24 Okt, 29 Okt, 4–5 Nov 2026).
-  - Ruang pagi: `3.14` (Bisma, Ajel) dan `3.17` (Andhika).
+  - Ruang per sesi (lihat `ruang.csv`): `3.14` (Bisma pagi dan sore, Ajel siang), `3.17` (Andhika pagi dan siang), `3.12` (Ajel pagi dan sore), `3.15` (Bisma siang), `4.13` (Andhika sore).
   - Ruang siang/sore: Masih dicatat di `ruang.csv`.
 - **Skenario per Sesi (40 foto):**  
   $$\text{Tirai (Buka/Tutup)} \times \text{Lampu (Mati/Menyala)} \times 5\text{ Titik} \times 2\text{ Foto}$$
@@ -134,7 +134,7 @@ Data Primer UB ──> Preprocessing Dasar ──┬──> PCD ──> Ekstraks
 | Risiko | Rencana Mitigasi & Penanganan |
 |---|---|
 | **Cahaya matahari luar membuat foto lampu mati terlihat sangat terang** | Fokus pada fitur berbasis blob terang di Region of Interest (ROI) plafon, bukan kecerahan global. Lakukan analisis terpisah untuk kondisi tirai buka vs tutup. |
-| **Keragaman ruangan terbatas (hanya 3.13, 3.14, 3.17)** | Gunakan skema data split per ruang/orang; cantumkan secara eksplisit keterbatasan generalisasi model pada laporan akhir. |
+| **Keragaman ruangan terbatas (hanya 3.12, 3.14, 3.15, 3.17, 4.13)** | Gunakan skema data split per ruang/orang; cantumkan secara eksplisit keterbatasan generalisasi model pada laporan akhir. |
 | **Perbedaan perangkat kamera dan resolusi foto** | Terapkan standarisasi dimensi melalui resize seragam; jadikan jenis kamera sebagai salah satu faktor analisis performa. |
 | **Foto salah folder atau terduplikasi** | Validasi duplikasi via hashing MD5 pada `preprocess.py`; jalankan skrip verifikasi konsistensi jumlah foto (mis. cek "10 foto per folder") sebelum pemrosesan data. |
 | **Kebocoran data privasi (GPS / metadata kamera)** | Hapus metadata EXIF dan GPS secara otomatis pada tahap preprocessing sebelum dataset dipublikasikan. |

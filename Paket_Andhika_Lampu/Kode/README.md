@@ -1,12 +1,46 @@
-# Kode Progress 1 – Deteksi Kondisi Lampu Ruangan
+# Kode Progress 1 & 2 – Deteksi Kondisi Lampu Ruangan
 
-1. Unduh folder Drive `Comvis Proyek/Data Primer` (klik kanan > Download), ekstrak ke `Projek Kelompok/Data Primer/`.
-   File di Drive tidak diubah sama sekali.
-2. Pasang library: `pip install pillow pillow-heif opencv-python numpy pandas matplotlib`
-3. Lengkapi `ruang.csv` (ruang sesi siang/sore).
-4. Jalankan dari folder `Kode/`:
-   `python preprocess.py --src "../Data Primer" --dst "../data_proses" --ruang ruang.csv`
-   Hasil: `data_proses/*.jpg` (sisi panjang 1024 px, tanpa EXIF), `metadata.csv`, `statistik.csv`.
-5. Buka `baseline_pcd.ipynb`, Run All. Hasil fitur tersimpan di `data_proses/fitur_baseline.csv`.
+Semua perintah dijalankan dari folder `Kode/`.
 
-Pemilik: preprocess.py = Bisma, baseline_pcd.ipynb = Fahrezel (peninjau), repo GitHub = Andhika.
+## Isi folder
+
+| File | Fungsi |
+| --- | --- |
+| `preprocess.py` | Merapikan foto mentah: HEIC jadi JPG, perbaiki orientasi, buang EXIF/GPS, resize 1024 px, buang duplikat. Menghasilkan `data_proses/*.jpg`, `metadata.csv`, `statistik.csv` |
+| `ruang.csv` | Nomor ruang tiap sesi (dibaca `preprocess.py`) |
+| `eda.ipynb` | Analisis data: jumlah foto, contoh foto, kecerahan, histogram V dan L, foto bermasalah (`data_proses/foto_bermasalah.csv`) |
+| `baseline_pcd.ipynb` | Patokan: aturan ambang satu fitur (kecerahan, rasio terang, blob). Menghasilkan `data_proses/fitur_baseline.csv` |
+| `pcd_eksplorasi.ipynb` | Perbandingan variasi PCD (ruang warna, gamma, CLAHE, Gaussian, Median, Otsu, adaptive, morfologi, ukuran ROI) dengan evaluasi latih, val, uji |
+| `pcd.py` | Pipeline PCD terpilih: fungsi `pcd(img_bgr)` (mask lampu) dan `hitung_fitur_pcd(img_bgr)` (fitur ringkas). Dipanggil oleh skrip dan notebook lain, tidak dijalankan langsung |
+| `generate_m1_deliverables.py` | Membuat `data_proses/raw/`, `data_proses/pcd/` (mask PNG), serta kolom `split` dan `file_pcd` di `metadata.csv` |
+
+## Urutan menjalankan
+
+1. Data mentah (unduhan Drive `Comvis Proyek/Data Primer`) ada di `../Data/Data Primer/`. Isinya tidak boleh diubah.
+2. Pasang library: `pip install pillow pillow-heif opencv-python numpy pandas matplotlib scikit-learn jupyter nbconvert`
+3. Pastikan `ruang.csv` lengkap (tidak ada ruang kosong untuk sesi kelas).
+4. Preprocessing:
+   `python preprocess.py --src "../Data/Data Primer" --dst "../data_proses" --ruang ruang.csv`
+   Setiap folder kelas harus "10 foto"; akhir output harus "Tanpa ruang tercatat: 0".
+5. Notebook (buka di VS Code lalu Run All, atau `jupyter nbconvert --to notebook --execute --inplace <nama>.ipynb`):
+   `eda.ipynb`, lalu `baseline_pcd.ipynb`, lalu `pcd_eksplorasi.ipynb`.
+6. Hasil untuk tim ML/DL:
+   `python generate_m1_deliverables.py`
+   Hasil: `data_proses/raw/` (citra resize), `data_proses/pcd/` (mask biner **PNG**, nama di kolom `file_pcd`), `metadata.csv` dengan kolom `split` (train/val/test).
+
+Catatan: `preprocess.py` menimpa `metadata.csv`, jadi kolom `split` dan `file_pcd` hilang. Jalankan `generate_m1_deliverables.py` lagi setelahnya.
+
+## Pembagian data (kolom `split`)
+
+- `test`: semua foto Fahrezel (ruang 3.12 dan 3.14)
+- `val`: foto sore Andhika (ruang 4.13)
+- `train`: sisanya (Bisma dan Andhika pagi/siang, termasuk close-up dan foto pengecoh)
+
+Pembagian ini per **orang**, bukan murni per ruang: ruang 3.14 muncul di train (Bisma) dan test (Fahrezel siang).
+
+## Pemilik
+
+- `preprocess.py`: Bisma
+- `baseline_pcd.ipynb`: Fahrezel (peninjau)
+- `eda.ipynb`, `pcd_eksplorasi.ipynb`, `pcd.py`, `generate_m1_deliverables.py`: Andhika (M1)
+- Repo GitHub: Andhika

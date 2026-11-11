@@ -25,7 +25,7 @@
 ---
 
 ### Slide 3: Objek yang Diamati & Tujuan Proyek
-> *"Objek yang kami amati adalah ruang-ruang kelas di lingkungan Universitas Brawijaya, spesifiknya di Gedung F FILKOM UB (seperti ruang 3.14, 3.17, dan 3.13) yang memiliki variasi pencahayaan alami dan buatan yang dinamis.*
+> *"Objek yang kami amati adalah ruang-ruang kelas di lingkungan Universitas Brawijaya, spesifiknya di Gedung F FILKOM UB (seperti ruang 3.12, 3.14, 3.15, 3.17, dan 4.13) yang memiliki variasi pencahayaan alami dan buatan yang dinamis.*
 >
 > *Tujuan utama proyek ini ada tiga:*
 > 1. *Mengklasifikasikan foto ruang kelas secara akurat ke dalam status **mati** atau **menyala**.*
