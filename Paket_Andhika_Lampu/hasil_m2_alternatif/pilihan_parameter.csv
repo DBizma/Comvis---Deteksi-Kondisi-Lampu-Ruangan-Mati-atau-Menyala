@@ -1,0 +1,6 @@
+method,cv_f1,cv_accuracy,params,trial
+WeightedKNN,0.9791139240506329,0.9791666666666666,"{""exif_weight"": 3.908797862821766, ""neighbors"": 31, ""p"": 2, ""scaler"": ""robust"", ""weights"": ""uniform""}",13
+SelectedKNN,0.9791073124406457,0.9791666666666666,"{""exif_weight"": 3.9558958334540693, ""k_features"": 10, ""neighbors"": 7, ""p"": 2, ""scaler"": ""robust"", ""weights"": ""uniform""}",29
+HistBoost,0.9612509039557674,0.9624999999999999,"{""iterations"": 200, ""l2"": 0.06730780896119949, ""leaf_nodes"": 6, ""learning_rate"": 0.26995655373034966, ""min_leaf"": 5}",10
+ExtraTrees,0.9341229341229341,0.9333333333333332,"{""class_weight"": null, ""depth"": null, ""max_features"": 0.9908208556203622, ""min_leaf"": 1}",8
+SoftVoting,0.9611006879299562,0.9625,"{""C"": 6.402713516369927, ""neighbors"": 25, ""weight_extra"": 0.2022575360777161, ""weight_knn"": 1.8567838574546647, ""weight_lr"": 0.20279761766775514}",13

@@ -1,0 +1,7 @@
+run_id,model,variant,threshold,cv_f1,cv_accuracy,params
+KNN_parameter,KNN,parameter,,0.9703358971651653,0.9708333333333333,"{""model__n_neighbors"": 7, ""model__p"": 1, ""model__weights"": ""uniform"", ""scaler"": ""RobustScaler()""}"
+KNN_parameter_ambang,KNN,parameter_ambang,0.5,0.9703358971651653,0.9708333333333333,"{""model__n_neighbors"": 7, ""model__p"": 1, ""model__weights"": ""uniform"", ""scaler"": ""RobustScaler()""}"
+SVM_parameter,SVM,parameter,,0.9550051599587203,0.9541666666666666,"{""model__C"": 10, ""model__class_weight"": null, ""model__gamma"": 0.001, ""model__kernel"": ""rbf"", ""scaler"": ""RobustScaler()""}"
+SVM_parameter_ambang,SVM,parameter_ambang,0.0,0.9550051599587203,0.9541666666666666,"{""model__C"": 10, ""model__class_weight"": null, ""model__gamma"": 0.001, ""model__kernel"": ""rbf"", ""scaler"": ""RobustScaler()""}"
+RandomForest_parameter,RandomForest,parameter,,0.9421631000578369,0.9375,"{""model__class_weight"": null, ""model__max_depth"": 10, ""model__max_features"": 1.0, ""model__min_samples_leaf"": 1, ""model__min_samples_split"": 5}"
+RandomForest_parameter_ambang,RandomForest,parameter_ambang,0.5,0.9421631000578369,0.9375,"{""model__class_weight"": null, ""model__max_depth"": 10, ""model__max_features"": 1.0, ""model__min_samples_leaf"": 1, ""model__min_samples_split"": 5}"

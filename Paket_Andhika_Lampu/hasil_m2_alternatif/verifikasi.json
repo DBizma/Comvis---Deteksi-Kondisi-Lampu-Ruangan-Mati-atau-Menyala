@@ -1,0 +1,8 @@
+{
+  "models_checked": 5,
+  "test_predictions_verified": 650,
+  "photos_recomputed": 3,
+  "source_hashes_unchanged": true,
+  "corrected_vs_previous_knn": 8,
+  "new_errors_vs_previous_knn": 1
+}
