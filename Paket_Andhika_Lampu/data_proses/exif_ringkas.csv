@@ -1,0 +1,423 @@
+file,model,waktu_exif,exposure_s,iso,fnum,focal35,bias_ev,ada_gps
+fahrezel_closeup_mati_01.jpg,iPhone 15,2026:10:24 10:28:47,0.04,1000.0,1.6,32.0,1.0,True
+fahrezel_closeup_mati_02.jpg,iPhone 15,2026:10:24 10:28:52,0.04,800.0,1.6,32.0,1.0,True
+fahrezel_closeup_mati_03.jpg,iPhone 15,2026:10:24 10:28:57,0.04,800.0,1.6,32.0,1.0,True
+fahrezel_closeup_mati_04.jpg,iPhone 15,2026:10:24 10:29:02,0.05,1000.0,1.6,32.0,1.0,True
+fahrezel_closeup_mati_05.jpg,iPhone 15,2026:10:24 10:29:08,0.04,800.0,1.6,32.0,1.0,True
+fahrezel_closeup_menyala_01.jpg,iPhone 15,2026:10:24 10:28:04,0.02,80.0,1.6,26.0,1.0,True
+fahrezel_closeup_menyala_02.jpg,iPhone 15,2026:10:24 10:28:11,0.02,80.0,1.6,26.0,1.0,True
+fahrezel_closeup_menyala_03.jpg,iPhone 15,2026:10:24 10:28:23,0.02,160.0,1.6,32.0,1.0,True
+fahrezel_closeup_menyala_04.jpg,iPhone 15,2026:10:24 10:28:29,0.02,125.0,1.6,32.0,1.0,True
+fahrezel_closeup_menyala_05.jpg,iPhone 15,2026:10:24 10:28:34,0.02,160.0,1.6,32.0,1.0,True
+fahrezel_kelas1_pagi_buka_mati_t1_1.jpg,iPhone 15,2026:10:24 10:34:56,0.008264462809917356,100.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_mati_t1_2.jpg,iPhone 15,2026:10:24 10:34:56,0.008264462809917356,100.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_mati_t2_1.jpg,iPhone 15,2026:10:24 10:35:02,0.008264462809917356,125.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_mati_t2_2.jpg,iPhone 15,2026:10:24 10:35:02,0.008264462809917356,125.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_mati_t3_1.jpg,iPhone 15,2026:10:24 10:35:11,0.008695652173913044,125.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_mati_t3_2.jpg,iPhone 15,2026:10:24 10:35:11,0.008771929824561403,125.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_mati_t4_1.jpg,iPhone 15,2026:10:24 10:35:16,0.008264462809917356,100.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_mati_t4_2.jpg,iPhone 15,2026:10:24 10:35:17,0.008264462809917356,100.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_mati_t5_1.jpg,iPhone 15,2026:10:24 10:35:22,0.008849557522123894,125.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_mati_t5_2.jpg,iPhone 15,2026:10:24 10:35:22,0.008849557522123894,125.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_menyala_t1_1.jpg,iPhone 15,2026:10:24 10:36:13,0.01,64.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_menyala_t1_2.jpg,iPhone 15,2026:10:24 10:36:14,0.01,64.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_menyala_t2_1.jpg,iPhone 15,2026:10:24 10:36:18,0.01,80.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_menyala_t2_2.jpg,iPhone 15,2026:10:24 10:36:19,0.01,80.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_menyala_t3_1.jpg,iPhone 15,2026:10:24 10:36:31,0.01,80.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_menyala_t3_2.jpg,iPhone 15,2026:10:24 10:36:31,0.01,80.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_menyala_t4_1.jpg,iPhone 15,2026:10:24 10:36:36,0.01,64.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_menyala_t4_2.jpg,iPhone 15,2026:10:24 10:36:37,0.01,64.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_menyala_t5_1.jpg,iPhone 15,2026:10:24 10:36:41,0.01,100.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_buka_menyala_t5_2.jpg,iPhone 15,2026:10:24 10:36:41,0.01,100.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_mati_t1_1.jpg,iPhone 15,2026:10:24 10:33:25,0.03571428571428571,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_mati_t1_2.jpg,iPhone 15,2026:10:24 10:33:25,0.034482758620689655,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_mati_t2_1.jpg,iPhone 15,2026:10:24 10:33:30,0.038461538461538464,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_mati_t2_2.jpg,iPhone 15,2026:10:24 10:33:31,0.038461538461538464,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_mati_t3_1.jpg,iPhone 15,2026:10:24 10:33:35,0.038461538461538464,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_mati_t3_2.jpg,iPhone 15,2026:10:24 10:33:36,0.037037037037037035,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_mati_t4_1.jpg,iPhone 15,2026:10:24 10:33:41,0.03333333333333333,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_mati_t4_2.jpg,iPhone 15,2026:10:24 10:33:41,0.03333333333333333,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_mati_t5_1.jpg,iPhone 15,2026:10:24 10:33:46,0.037037037037037035,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_mati_t5_2.jpg,iPhone 15,2026:10:24 10:33:47,0.037037037037037035,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_menyala_t1_1.jpg,iPhone 15,2026:10:24 10:24:36,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_menyala_t1_2.jpg,iPhone 15,2026:10:24 10:24:36,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_menyala_t2_1.jpg,iPhone 15,2026:10:24 10:24:43,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_menyala_t2_2.jpg,iPhone 15,2026:10:24 10:24:43,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_menyala_t3_1.jpg,iPhone 15,2026:10:24 10:24:48,0.02,250.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_menyala_t3_2.jpg,iPhone 15,2026:10:24 10:24:49,0.02,250.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_menyala_t4_1.jpg,iPhone 15,2026:10:24 10:24:57,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_menyala_t4_2.jpg,iPhone 15,2026:10:24 10:24:57,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_menyala_t5_1.jpg,iPhone 15,2026:10:24 10:25:04,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas1_pagi_tutup_menyala_t5_2.jpg,iPhone 15,2026:10:24 10:25:04,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_mati_t1_1.jpg,iPhone 15,2026:11:04 12:05:49,0.008264462809917356,125.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_mati_t1_2.jpg,iPhone 15,2026:11:04 12:05:49,0.008264462809917356,125.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_mati_t2_1.jpg,iPhone 15,2026:11:04 12:05:54,0.009615384615384616,125.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_mati_t2_2.jpg,iPhone 15,2026:11:04 12:05:55,0.009523809523809525,125.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_mati_t3_1.jpg,iPhone 15,2026:11:04 12:05:58,0.009009009009009009,125.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_mati_t3_2.jpg,iPhone 15,2026:11:04 12:05:58,0.00909090909090909,125.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_mati_t4_1.jpg,iPhone 15,2026:11:04 12:06:11,0.008264462809917356,125.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_mati_t4_2.jpg,iPhone 15,2026:11:04 12:06:11,0.008264462809917356,125.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_mati_t5_1.jpg,iPhone 15,2026:11:04 12:06:15,0.01020408163265306,125.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_mati_t5_2.jpg,iPhone 15,2026:11:04 12:06:15,0.01020408163265306,125.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_menyala_t1_1.jpg,iPhone 15,2026:11:04 12:06:36,0.01,100.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_menyala_t1_2.jpg,iPhone 15,2026:11:04 12:06:36,0.01,100.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_menyala_t2_1.jpg,iPhone 15,2026:11:04 12:06:41,0.01,100.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_menyala_t2_2.jpg,iPhone 15,2026:11:04 12:06:41,0.01,100.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_menyala_t3_1.jpg,iPhone 15,2026:11:04 12:06:48,0.01,100.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_menyala_t3_2.jpg,iPhone 15,2026:11:04 12:06:48,0.01,100.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_menyala_t4_1.jpg,iPhone 15,2026:11:04 12:06:53,0.01,80.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_menyala_t4_2.jpg,iPhone 15,2026:11:04 12:06:53,0.01,80.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_menyala_t5_1.jpg,iPhone 15,2026:11:04 12:06:57,0.01,100.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_buka_menyala_t5_2.jpg,iPhone 15,2026:11:04 12:06:58,0.01,100.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_mati_t1_1.jpg,,,,,,,,False
+fahrezel_kelas2_siang_tutup_mati_t1_2.jpg,iPhone 15,2026:11:04 12:05:01,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_mati_t2_1.jpg,iPhone 15,2026:11:04 12:05:01,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_mati_t2_2.jpg,iPhone 15,2026:11:04 12:05:06,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_mati_t3_1.jpg,iPhone 15,2026:11:04 12:05:07,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_mati_t3_2.jpg,iPhone 15,2026:11:04 12:05:10,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_mati_t4_1.jpg,iPhone 15,2026:11:04 12:05:10,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_mati_t4_2.jpg,iPhone 15,2026:11:04 12:05:15,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_mati_t5_1.jpg,iPhone 15,2026:11:04 12:05:19,0.04,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_mati_t5_2.jpg,iPhone 15,2026:11:04 12:05:19,0.04,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_menyala_t1_1.jpg,iPhone 15,2026:11:04 12:04:28,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_menyala_t1_2.jpg,iPhone 15,2026:11:04 12:04:29,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_menyala_t2_1.jpg,iPhone 15,2026:11:04 12:04:33,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_menyala_t2_2.jpg,iPhone 15,2026:11:04 12:04:34,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_menyala_t3_1.jpg,iPhone 15,2026:11:04 12:04:37,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_menyala_t3_2.jpg,iPhone 15,2026:11:04 12:04:38,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_menyala_t4_1.jpg,iPhone 15,2026:11:04 12:04:43,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_menyala_t4_2.jpg,iPhone 15,2026:11:04 12:04:43,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_menyala_t5_1.jpg,iPhone 15,2026:11:04 12:04:48,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas2_siang_tutup_menyala_t5_2.jpg,iPhone 15,2026:11:04 12:04:48,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_mati_t1_1.jpg,iPhone 15,2026:10:29 15:53:23,0.02,125.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_mati_t1_2.jpg,iPhone 15,2026:10:29 15:53:23,0.02,125.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_mati_t2_1.jpg,iPhone 15,2026:10:29 15:53:28,0.02,250.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_mati_t2_2.jpg,iPhone 15,2026:10:29 15:53:29,0.02,250.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_mati_t3_1.jpg,iPhone 15,2026:10:29 15:53:32,0.02,250.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_mati_t3_2.jpg,iPhone 15,2026:10:29 15:53:33,0.02,250.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_mati_t4_1.jpg,iPhone 15,2026:10:29 15:53:38,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_mati_t4_2.jpg,iPhone 15,2026:10:29 15:53:38,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_mati_t5_1.jpg,iPhone 15,2026:10:29 15:53:43,0.02,320.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_mati_t5_2.jpg,iPhone 15,2026:10:29 15:53:44,0.02,320.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_menyala_t1_1.jpg,iPhone 15,2026:10:29 15:52:45,0.02,80.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_menyala_t1_2.jpg,iPhone 15,2026:10:29 15:52:45,0.02,80.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_menyala_t2_1.jpg,iPhone 15,2026:10:29 15:52:51,0.02,100.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_menyala_t2_2.jpg,iPhone 15,2026:10:29 15:52:51,0.02,100.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_menyala_t3_1.jpg,iPhone 15,2026:10:29 15:52:55,0.02,100.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_menyala_t3_2.jpg,iPhone 15,2026:10:29 15:52:55,0.02,100.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_menyala_t4_1.jpg,iPhone 15,2026:10:29 15:53:00,0.02,80.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_menyala_t4_2.jpg,iPhone 15,2026:10:29 15:53:00,0.02,80.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_menyala_t5_1.jpg,iPhone 15,2026:10:29 15:53:06,0.02,125.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_buka_menyala_t5_2.jpg,iPhone 15,2026:10:29 15:53:06,0.02,125.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_mati_t1_1.jpg,iPhone 15,2026:10:29 15:50:53,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_mati_t1_2.jpg,iPhone 15,2026:10:29 15:50:54,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_mati_t2_1.jpg,iPhone 15,2026:10:29 15:50:59,0.058823529411764705,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_mati_t2_2.jpg,iPhone 15,2026:10:29 15:51:00,0.058823529411764705,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_mati_t3_1.jpg,iPhone 15,2026:10:29 15:51:03,0.058823529411764705,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_mati_t3_2.jpg,iPhone 15,2026:10:29 15:51:04,0.058823529411764705,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_mati_t4_1.jpg,iPhone 15,2026:10:29 15:51:09,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_mati_t4_2.jpg,iPhone 15,2026:10:29 15:51:10,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_mati_t5_1.jpg,iPhone 15,2026:10:29 15:51:15,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_mati_t5_2.jpg,iPhone 15,2026:10:29 15:51:16,0.05,1000.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_menyala_t1_1.jpg,iPhone 15,2026:10:29 15:51:37,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_menyala_t1_2.jpg,iPhone 15,2026:10:29 15:51:37,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_menyala_t2_1.jpg,iPhone 15,2026:10:29 15:51:43,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_menyala_t2_2.jpg,iPhone 15,2026:10:29 15:51:43,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_menyala_t3_1.jpg,iPhone 15,2026:10:29 15:51:47,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_menyala_t3_2.jpg,iPhone 15,2026:10:29 15:51:48,0.02,160.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_menyala_t4_1.jpg,iPhone 15,2026:10:29 15:51:53,0.02,125.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_menyala_t4_2.jpg,iPhone 15,2026:10:29 15:51:53,0.02,125.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_menyala_t5_1.jpg,iPhone 15,2026:10:29 15:51:58,0.02,200.0,1.6,26.0,1.0,True
+fahrezel_kelas3_sore_tutup_menyala_t5_2.jpg,iPhone 15,2026:10:29 15:51:58,0.02,200.0,1.6,26.0,1.0,True
+andhika_closeup_mati_01.jpg,Galaxy A17 5G,2026:10:24 10:26:27,0.058823529,800.0,2.2,17.0,0.0,False
+andhika_closeup_mati_02.jpg,Galaxy A17 5G,2026:10:24 10:26:28,0.058823529,800.0,2.2,17.0,0.0,False
+andhika_closeup_mati_03.jpg,Galaxy A17 5G,2026:10:24 10:26:29,0.058823529,800.0,2.2,17.0,0.0,False
+andhika_closeup_mati_04.jpg,Galaxy A17 5G,2026:10:24 10:26:30,0.058823529,800.0,2.2,17.0,0.0,False
+andhika_closeup_mati_05.jpg,Galaxy A17 5G,2026:10:24 10:26:31,0.058823529,800.0,2.2,17.0,0.0,False
+andhika_closeup_mati_06.jpg,Galaxy A17 5G,2026:10:24 12:12:56,0.125,1600.0,2.2,17.0,0.0,False
+andhika_closeup_mati_07.jpg,Galaxy A17 5G,2026:10:24 12:12:58,0.125,1600.0,2.2,17.0,0.0,False
+andhika_closeup_mati_08.jpg,Galaxy A17 5G,2026:10:24 12:12:59,0.125,800.0,2.2,17.0,0.0,False
+andhika_closeup_mati_09.jpg,Galaxy A17 5G,2026:10:24 12:13:01,0.125,800.0,2.2,17.0,0.0,False
+andhika_closeup_mati_10.jpg,Galaxy A17 5G,2026:10:24 12:13:03,0.125,800.0,2.2,17.0,0.0,False
+andhika_closeup_menyala_01.jpg,Galaxy A17 5G,2026:10:24 10:26:15,0.008333333,160.0,2.2,17.0,0.0,False
+andhika_closeup_menyala_02.jpg,Galaxy A17 5G,2026:10:24 10:26:16,0.01,125.0,2.2,17.0,0.0,False
+andhika_closeup_menyala_03.jpg,Galaxy A17 5G,2026:10:24 10:26:17,0.01,125.0,2.2,17.0,0.0,False
+andhika_closeup_menyala_04.jpg,Galaxy A17 5G,2026:10:24 10:26:18,0.01,125.0,2.2,17.0,0.0,False
+andhika_closeup_menyala_05.jpg,Galaxy A17 5G,2026:10:24 10:26:19,0.01,125.0,2.2,17.0,0.0,False
+andhika_closeup_menyala_06.jpg,Galaxy A17 5G,2026:10:24 12:12:35,0.008333333,100.0,2.2,17.0,0.0,False
+andhika_closeup_menyala_07.jpg,Galaxy A17 5G,2026:10:24 12:12:36,0.008333333,100.0,2.2,17.0,0.0,False
+andhika_closeup_menyala_08.jpg,Galaxy A17 5G,2026:10:24 12:12:40,0.008333333,100.0,2.2,17.0,0.0,False
+andhika_closeup_menyala_09.jpg,Galaxy A17 5G,2026:10:24 12:12:41,0.008333333,100.0,2.2,17.0,0.0,False
+andhika_closeup_menyala_10.jpg,Galaxy A17 5G,2026:10:24 12:12:42,0.008333333,100.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_mati_t1_1.jpg,Galaxy A17 5G,2026:10:24 10:22:12,0.007194244,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_mati_t1_2.jpg,Galaxy A17 5G,2026:10:24 10:22:19,0.006944444,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_mati_t2_1.jpg,Galaxy A17 5G,2026:10:24 10:22:27,0.008928571,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_mati_t2_2.jpg,Galaxy A17 5G,2026:10:24 10:22:35,0.007874015,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_mati_t3_1.jpg,Galaxy A17 5G,2026:10:24 10:22:46,0.01,100.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_mati_t3_2.jpg,Galaxy A17 5G,2026:10:24 10:22:46,0.01,100.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_mati_t4_1.jpg,Galaxy A17 5G,2026:10:24 10:22:51,0.009433962,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_mati_t4_2.jpg,Galaxy A17 5G,2026:10:24 10:22:52,0.009433962,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_mati_t5_1.jpg,Galaxy A17 5G,2026:10:24 10:23:02,0.008547008,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_mati_t5_2.jpg,Galaxy A17 5G,2026:10:24 10:23:03,0.008547008,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_menyala_t1_1.jpg,Galaxy A17 5G,2026:10:24 10:23:26,0.00625,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_menyala_t1_2.jpg,Galaxy A17 5G,2026:10:24 10:23:26,0.00625,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_menyala_t2_1.jpg,Galaxy A17 5G,2026:10:24 10:23:33,0.008,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_menyala_t2_2.jpg,Galaxy A17 5G,2026:10:24 10:23:34,0.008,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_menyala_t3_1.jpg,Galaxy A17 5G,2026:10:24 10:23:40,0.01,64.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_menyala_t3_2.jpg,Galaxy A17 5G,2026:10:24 10:23:41,0.01,64.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_menyala_t4_1.jpg,Galaxy A17 5G,2026:10:24 10:23:48,0.007936507,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_menyala_t4_2.jpg,Galaxy A17 5G,2026:10:24 10:23:49,0.007936507,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_menyala_t5_1.jpg,Galaxy A17 5G,2026:10:24 10:23:58,0.007874015,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_buka_menyala_t5_2.jpg,Galaxy A17 5G,2026:10:24 10:23:58,0.007874015,50.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_mati_t1_1.jpg,Galaxy A17 5G,2026:10:24 10:25:26,0.033333333,400.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_mati_t1_2.jpg,Galaxy A17 5G,2026:10:24 10:25:28,0.033333333,400.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_mati_t2_1.jpg,Galaxy A17 5G,2026:10:24 10:25:34,0.025,500.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_mati_t2_2.jpg,Galaxy A17 5G,2026:10:24 10:25:35,0.025,500.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_mati_t3_1.jpg,Galaxy A17 5G,2026:10:24 10:25:41,0.041666666,500.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_mati_t3_2.jpg,Galaxy A17 5G,2026:10:24 10:25:41,0.041666666,500.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_mati_t4_1.jpg,Galaxy A17 5G,2026:10:24 10:25:46,0.033333333,400.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_mati_t4_2.jpg,Galaxy A17 5G,2026:10:24 10:25:47,0.033333333,400.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_mati_t5_1.jpg,Galaxy A17 5G,2026:10:24 10:25:55,0.033333333,500.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_mati_t5_2.jpg,Galaxy A17 5G,2026:10:24 10:25:56,0.033333333,500.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_menyala_t1_1.jpg,Galaxy A17 5G,2026:10:24 10:24:39,0.02,200.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_menyala_t1_2.jpg,Galaxy A17 5G,2026:10:24 10:24:40,0.02,200.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_menyala_t2_1.jpg,Galaxy A17 5G,2026:10:24 10:24:46,0.025,125.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_menyala_t2_2.jpg,Galaxy A17 5G,2026:10:24 10:24:46,0.025,125.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_menyala_t3_1.jpg,Galaxy A17 5G,2026:10:24 10:24:53,0.016666666,125.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_menyala_t3_2.jpg,Galaxy A17 5G,2026:10:24 10:24:54,0.02,100.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_menyala_t4_1.jpg,Galaxy A17 5G,2026:10:24 10:25:00,0.025,160.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_menyala_t4_2.jpg,Galaxy A17 5G,2026:10:24 10:25:01,0.02499,160.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_menyala_t5_1.jpg,Galaxy A17 5G,2026:10:24 10:25:10,0.025,125.0,2.2,17.0,0.0,False
+andhika_kelas1_pagi_tutup_menyala_t5_2.jpg,Galaxy A17 5G,2026:10:24 10:25:11,0.025,125.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_mati_t1_1.jpg,Galaxy A17 5G,2026:10:24 12:10:32,0.006711409,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_mati_t1_2.jpg,Galaxy A17 5G,2026:10:24 12:10:33,0.006711409,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_mati_t2_1.jpg,Galaxy A17 5G,2026:10:24 12:10:38,0.01,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_mati_t2_2.jpg,Galaxy A17 5G,2026:10:24 12:10:39,0.01,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_mati_t3_1.jpg,Galaxy A17 5G,2026:10:24 12:10:43,0.008333333,80.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_mati_t3_2.jpg,Galaxy A17 5G,2026:10:24 12:10:43,0.01,80.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_mati_t4_1.jpg,Galaxy A17 5G,2026:10:24 12:10:49,0.008333333,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_mati_t4_2.jpg,Galaxy A17 5G,2026:10:24 12:10:49,0.008333333,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_mati_t5_1.jpg,Galaxy A17 5G,2026:10:24 12:10:55,0.008333333,80.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_mati_t5_2.jpg,Galaxy A17 5G,2026:10:24 12:10:56,0.008333333,80.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_menyala_t1_1.jpg,Galaxy A17 5G,2026:10:24 12:11:13,0.005586592,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_menyala_t1_2.jpg,Galaxy A17 5G,2026:10:24 12:11:13,0.005586592,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_menyala_t2_1.jpg,Galaxy A17 5G,2026:10:24 12:11:18,0.008333333,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_menyala_t2_2.jpg,Galaxy A17 5G,2026:10:24 12:11:19,0.008333333,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_menyala_t3_1.jpg,Galaxy A17 5G,2026:10:24 12:11:22,0.008333333,80.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_menyala_t3_2.jpg,Galaxy A17 5G,2026:10:24 12:11:23,0.008333333,80.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_menyala_t4_1.jpg,Galaxy A17 5G,2026:10:24 12:11:28,0.008231,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_menyala_t4_2.jpg,Galaxy A17 5G,2026:10:24 12:11:29,0.008264462,50.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_menyala_t5_1.jpg,Galaxy A17 5G,2026:10:24 12:11:35,0.008333333,64.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_buka_menyala_t5_2.jpg,Galaxy A17 5G,2026:10:24 12:11:35,0.008333333,64.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_mati_t1_1.jpg,Galaxy A17 5G,2026:10:24 12:09:21,0.071428571,800.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_mati_t1_2.jpg,Galaxy A17 5G,2026:10:24 12:09:22,0.071428571,800.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_mati_t2_1.jpg,Galaxy A17 5G,2026:10:24 12:09:29,0.076923076,800.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_mati_t2_2.jpg,Galaxy A17 5G,2026:10:24 12:09:31,0.076923076,800.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_mati_t3_1.jpg,Galaxy A17 5G,2026:10:24 12:09:35,0.09090909,800.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_mati_t3_2.jpg,Galaxy A17 5G,2026:10:24 12:09:36,0.09090909,800.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_mati_t4_1.jpg,Galaxy A17 5G,2026:10:24 12:09:43,0.071428571,800.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_mati_t4_2.jpg,Galaxy A17 5G,2026:10:24 12:09:45,0.071428571,800.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_mati_t5_1.jpg,Galaxy A17 5G,2026:10:24 12:09:50,0.05,800.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_mati_t5_2.jpg,Galaxy A17 5G,2026:10:24 12:09:52,0.05,800.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_menyala_t1_1.jpg,Galaxy A17 5G,2026:10:24 12:12:09,0.025,200.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_menyala_t1_2.jpg,Galaxy A17 5G,2026:10:24 12:12:10,0.025,200.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_menyala_t2_1.jpg,Galaxy A17 5G,2026:10:24 12:12:15,0.025,200.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_menyala_t2_2.jpg,Galaxy A17 5G,2026:10:24 12:12:16,0.025,200.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_menyala_t3_1.jpg,Galaxy A17 5G,2026:10:24 12:12:19,0.025,125.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_menyala_t3_2.jpg,Galaxy A17 5G,2026:10:24 12:12:20,0.025,125.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_menyala_t4_1.jpg,Galaxy A17 5G,2026:10:24 12:12:25,0.025,200.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_menyala_t4_2.jpg,Galaxy A17 5G,2026:10:24 12:12:25,0.025,200.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_menyala_t5_1.jpg,Galaxy A17 5G,2026:10:24 12:12:31,0.025,200.0,2.2,17.0,0.0,False
+andhika_kelas2_siang_tutup_menyala_t5_2.jpg,Galaxy A17 5G,2026:10:24 12:12:31,0.025,200.0,2.2,17.0,0.0,False
+andhika_kelas3_sore_buka_mati_t1_1.jpg,Galaxy A17 5G,2026:11:05 16:20:47,0.008333333,250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_mati_t1_2.jpg,Galaxy A17 5G,2026:11:05 16:20:48,0.008333333,250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_mati_t2_1.jpg,Galaxy A17 5G,2026:11:05 16:20:54,0.016666666,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_mati_t2_2.jpg,Galaxy A17 5G,2026:11:05 16:20:55,0.016666666,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_mati_t3_1.jpg,Galaxy A17 5G,2026:11:05 16:20:59,0.02,250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_mati_t3_2.jpg,Galaxy A17 5G,2026:11:05 16:21:00,0.02,250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_mati_t4_1.jpg,Galaxy A17 5G,2026:11:05 16:21:08,0.01,400.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_mati_t4_2.jpg,Galaxy A17 5G,2026:11:05 16:21:09,0.01,400.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_mati_t5_1.jpg,Galaxy A17 5G,2026:11:05 16:21:16,0.02,250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_mati_t5_2.jpg,Galaxy A17 5G,2026:11:05 16:21:17,0.02,250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_menyala_t1_1.jpg,Galaxy A17 5G,2026:11:05 16:21:38,0.01,125.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_menyala_t1_2.jpg,Galaxy A17 5G,2026:11:05 16:21:40,0.01,125.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_menyala_t2_1.jpg,Galaxy A17 5G,2026:11:05 16:21:46,0.008333333,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_menyala_t2_2.jpg,Galaxy A17 5G,2026:11:05 16:21:47,0.008333333,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_menyala_t3_1.jpg,Galaxy A17 5G,2026:11:05 16:21:51,0.01,200.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_menyala_t3_2.jpg,Galaxy A17 5G,2026:11:05 16:21:53,0.01,200.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_menyala_t4_1.jpg,Galaxy A17 5G,2026:11:05 16:22:00,0.01,200.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_menyala_t4_2.jpg,Galaxy A17 5G,2026:11:05 16:22:01,0.01,200.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_menyala_t5_1.jpg,Galaxy A17 5G,2026:11:05 16:22:09,0.01,250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_buka_menyala_t5_2.jpg,Galaxy A17 5G,2026:11:05 16:22:10,0.01,200.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_mati_t1_1.jpg,Galaxy A17 5G,2026:11:05 16:19:31,0.05,1250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_mati_t1_2.jpg,Galaxy A17 5G,2026:11:05 16:19:38,0.05,1250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_mati_t2_1.jpg,Galaxy A17 5G,2026:11:05 16:19:45,0.071428571,1000.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_mati_t2_2.jpg,Galaxy A17 5G,2026:11:05 16:19:46,0.05,1600.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_mati_t3_1.jpg,Galaxy A17 5G,2026:11:05 16:19:54,0.09090909,1000.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_mati_t3_2.jpg,Galaxy A17 5G,2026:11:05 16:19:55,0.09090909,1000.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_mati_t4_1.jpg,Galaxy A17 5G,2026:11:05 16:20:04,0.05,1600.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_mati_t4_2.jpg,Galaxy A17 5G,2026:11:05 16:20:06,0.05,1600.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_mati_t5_1.jpg,Galaxy A17 5G,2026:11:05 16:20:15,0.05,1250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_mati_t5_2.jpg,Galaxy A17 5G,2026:11:05 16:20:16,0.05,1250.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_menyala_t1_1.jpg,Galaxy A17 5G,2026:11:05 16:22:40,0.016666666,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_menyala_t1_2.jpg,Galaxy A17 5G,2026:11:05 16:22:41,0.016666666,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_menyala_t2_1.jpg,Galaxy A17 5G,2026:11:05 16:22:46,0.016666666,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_menyala_t2_2.jpg,Galaxy A17 5G,2026:11:05 16:22:47,0.016666666,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_menyala_t3_1.jpg,Galaxy A17 5G,2026:11:05 16:22:50,0.01,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_menyala_t3_2.jpg,Galaxy A17 5G,2026:11:05 16:22:52,0.01,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_menyala_t4_1.jpg,Galaxy A17 5G,2026:11:05 16:22:59,0.01,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_menyala_t4_2.jpg,Galaxy A17 5G,2026:11:05 16:22:59,0.01,320.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_menyala_t5_1.jpg,Galaxy A17 5G,2026:11:05 16:23:05,0.01,500.0,1.8,27.0,0.0,False
+andhika_kelas3_sore_tutup_menyala_t5_2.jpg,Galaxy A17 5G,2026:11:05 16:23:06,0.01,500.0,1.8,27.0,0.0,False
+bisma_closeup_mati_01.jpg,Galaxy S23 Ultra,2026:10:24 10:09:49,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_closeup_mati_02.jpg,Galaxy S23 Ultra,2026:10:24 10:09:51,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_closeup_mati_03.jpg,Galaxy S23 Ultra,2026:10:24 10:09:57,0.04162186,1600.0,2.2,13.0,0.0,False
+bisma_closeup_mati_04.jpg,Galaxy S23 Ultra,2026:10:24 10:10:01,0.04162186,1000.0,2.2,13.0,0.0,False
+bisma_closeup_mati_05.jpg,Galaxy S23 Ultra,2026:10:24 10:10:02,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_closeup_mati_06.jpg,Galaxy S23 Ultra,2026:10:24 12:12:44,0.039965296,2000.0,2.2,13.0,0.0,False
+bisma_closeup_mati_07.jpg,Galaxy S23 Ultra,2026:10:24 12:12:46,0.04162186,1600.0,2.2,13.0,0.0,False
+bisma_closeup_mati_08.jpg,Galaxy S23 Ultra,2026:10:24 12:12:48,0.04162186,1600.0,2.2,13.0,0.0,False
+bisma_closeup_mati_09.jpg,Galaxy S23 Ultra,2026:10:24 12:12:51,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_closeup_mati_10.jpg,Galaxy S23 Ultra,2026:10:24 12:12:53,0.04162186,1600.0,2.2,13.0,0.0,False
+bisma_closeup_menyala_01.jpg,Galaxy S23 Ultra,2026:10:24 10:10:13,0.014283729,200.0,2.2,13.0,0.0,False
+bisma_closeup_menyala_02.jpg,Galaxy S23 Ultra,2026:10:24 10:10:19,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_closeup_menyala_03.jpg,Galaxy S23 Ultra,2026:10:24 10:10:22,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_closeup_menyala_04.jpg,Galaxy S23 Ultra,2026:10:24 10:10:24,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_closeup_menyala_05.jpg,Galaxy S23 Ultra,2026:10:24 10:10:25,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_closeup_menyala_06.jpg,Galaxy S23 Ultra,2026:10:24 12:13:00,0.019982648,80.0,2.2,13.0,0.0,False
+bisma_closeup_menyala_07.jpg,Galaxy S23 Ultra,2026:10:24 12:13:02,0.019982648,80.0,2.2,13.0,0.0,False
+bisma_closeup_menyala_08.jpg,Galaxy S23 Ultra,2026:10:24 12:13:04,0.019982648,100.0,2.2,13.0,0.0,False
+bisma_closeup_menyala_09.jpg,Galaxy S23 Ultra,2026:10:24 12:13:06,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_closeup_menyala_10.jpg,Galaxy S23 Ultra,2026:10:24 12:13:07,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_pengecoh_mati_01.jpg,Galaxy S23 Ultra,2026:10:29 15:22:42,0.02633872,250.0,1.7,23.0,0.0,False
+bisma_pengecoh_mati_02.jpg,Galaxy S23 Ultra,2026:10:29 15:22:45,0.0166674,800.0,1.7,23.0,0.0,False
+bisma_pengecoh_mati_03.jpg,Galaxy S23 Ultra,2026:10:29 15:43:44,0.033334798,640.0,2.2,13.0,0.0,False
+bisma_pengecoh_mati_04.jpg,Galaxy S23 Ultra,2026:10:29 15:43:58,0.040510028,640.0,1.7,23.0,0.0,False
+bisma_pengecoh_mati_05.jpg,Galaxy S23 Ultra,2026:10:29 15:50:18,0.019239352,80.0,1.7,23.0,0.0,False
+bisma_pengecoh_mati_06.jpg,Galaxy S23 Ultra,2026:10:29 15:51:00,0.019982648,640.0,1.7,23.0,0.0,False
+bisma_pengecoh_mati_07.jpg,Galaxy S23 Ultra,2026:10:29 15:51:24,0.0083337,250.0,1.7,23.0,0.0,False
+bisma_pengecoh_mati_08.jpg,Galaxy S23 Ultra,2026:10:29 15:51:27,0.0166674,640.0,1.7,23.0,0.0,False
+bisma_pengecoh_menyala_01.jpg,Galaxy S23 Ultra,2026:10:29 15:22:05,0.010633315,320.0,2.2,13.0,0.0,False
+bisma_pengecoh_menyala_02.jpg,Galaxy S23 Ultra,2026:10:29 15:22:09,0.019982648,320.0,2.2,13.0,0.0,False
+bisma_pengecoh_menyala_03.jpg,Galaxy S23 Ultra,2026:10:29 15:50:25,0.009991324,100.0,1.7,23.0,0.0,False
+bisma_pengecoh_menyala_04.jpg,Galaxy S23 Ultra,2026:10:29 15:54:11,0.009991324,125.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_mati_t1_1.jpg,Galaxy S23 Ultra,2026:10:24 10:04:56,0.005567099,64.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_mati_t1_2.jpg,Galaxy S23 Ultra,2026:10:24 10:05:02,0.009991324,40.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_mati_t2_1.jpg,Galaxy S23 Ultra,2026:10:24 10:05:10,0.007746198,100.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_mati_t2_2.jpg,Galaxy S23 Ultra,2026:10:24 10:05:16,0.005273646,125.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_mati_t3_1.jpg,Galaxy S23 Ultra,2026:10:24 10:06:01,0.005273646,160.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_mati_t3_2.jpg,Galaxy S23 Ultra,2026:10:24 10:06:08,0.005567099,200.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_mati_t4_1.jpg,Galaxy S23 Ultra,2026:10:24 10:06:20,0.0083337,80.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_mati_t4_2.jpg,Galaxy S23 Ultra,2026:10:24 10:06:23,0.002783549,200.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_mati_t5_1.jpg,Galaxy S23 Ultra,2026:10:24 10:06:30,0.004822879,100.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_mati_t5_2.jpg,Galaxy S23 Ultra,2026:10:24 10:06:33,0.0083337,80.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_menyala_t1_1.jpg,Galaxy S23 Ultra,2026:10:24 10:06:53,0.005567099,40.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_menyala_t1_2.jpg,Galaxy S23 Ultra,2026:10:24 10:06:54,0.005567099,50.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_menyala_t2_1.jpg,Galaxy S23 Ultra,2026:10:24 10:07:07,0.0083337,50.0,1.7,23.0,0.0,False
+bisma_kelas1_pagi_buka_menyala_t2_2.jpg,Galaxy S23 Ultra,2026:10:24 10:07:11,0.0083337,64.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_buka_menyala_t3_1.jpg,Galaxy S23 Ultra,2026:10:24 10:07:17,0.012922109,64.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_buka_menyala_t3_2.jpg,Galaxy S23 Ultra,2026:10:24 10:07:19,0.0083337,100.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_buka_menyala_t4_1.jpg,Galaxy S23 Ultra,2026:10:24 10:07:26,0.0083337,80.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_buka_menyala_t4_2.jpg,Galaxy S23 Ultra,2026:10:24 10:07:27,0.0083337,80.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_buka_menyala_t5_1.jpg,Galaxy S23 Ultra,2026:10:24 10:07:34,0.0083337,100.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_buka_menyala_t5_2.jpg,Galaxy S23 Ultra,2026:10:24 10:07:34,0.0083337,100.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_mati_t1_1.jpg,Galaxy S23 Ultra,2026:10:24 10:09:07,0.039965296,1000.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_mati_t1_2.jpg,Galaxy S23 Ultra,2026:10:24 10:09:09,0.039965296,1000.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_mati_t2_1.jpg,Galaxy S23 Ultra,2026:10:24 10:09:15,0.04162186,1000.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_mati_t2_2.jpg,Galaxy S23 Ultra,2026:10:24 10:09:17,0.04162186,1000.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_mati_t3_1.jpg,Galaxy S23 Ultra,2026:10:24 10:09:21,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_mati_t3_2.jpg,Galaxy S23 Ultra,2026:10:24 10:09:22,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_mati_t4_1.jpg,Galaxy S23 Ultra,2026:10:24 10:09:29,0.04162186,1000.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_mati_t4_2.jpg,Galaxy S23 Ultra,2026:10:24 10:09:31,0.04162186,1000.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_mati_t5_1.jpg,Galaxy S23 Ultra,2026:10:24 10:09:38,0.04162186,800.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_mati_t5_2.jpg,Galaxy S23 Ultra,2026:10:24 10:09:42,0.04162186,800.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_menyala_t1_1.jpg,Galaxy S23 Ultra,2026:10:24 10:21:54,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_menyala_t1_2.jpg,Galaxy S23 Ultra,2026:10:24 10:21:55,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_menyala_t2_1.jpg,Galaxy S23 Ultra,2026:10:24 10:22:09,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_menyala_t2_2.jpg,Galaxy S23 Ultra,2026:10:24 10:22:12,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_menyala_t3_1.jpg,Galaxy S23 Ultra,2026:10:24 10:22:16,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_menyala_t3_2.jpg,Galaxy S23 Ultra,2026:10:24 10:22:17,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_menyala_t4_1.jpg,Galaxy S23 Ultra,2026:10:24 10:22:22,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_menyala_t4_2.jpg,Galaxy S23 Ultra,2026:10:24 10:22:24,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_menyala_t5_1.jpg,Galaxy S23 Ultra,2026:10:24 10:22:30,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas1_pagi_tutup_menyala_t5_2.jpg,Galaxy S23 Ultra,2026:10:24 10:22:31,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_mati_t1_1.jpg,Galaxy S23 Ultra,2026:10:24 12:11:25,0.007704364,50.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_mati_t1_2.jpg,Galaxy S23 Ultra,2026:10:24 12:11:26,0.007704364,50.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_mati_t2_1.jpg,Galaxy S23 Ultra,2026:10:24 12:11:31,0.0083337,64.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_mati_t2_2.jpg,Galaxy S23 Ultra,2026:10:24 12:11:31,0.011881754,50.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_mati_t3_1.jpg,Galaxy S23 Ultra,2026:10:24 12:11:33,0.004822879,125.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_mati_t3_2.jpg,Galaxy S23 Ultra,2026:10:24 12:11:34,0.004822879,125.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_mati_t4_1.jpg,Galaxy S23 Ultra,2026:10:24 12:11:37,0.0083337,80.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_mati_t4_2.jpg,Galaxy S23 Ultra,2026:10:24 12:11:38,0.002783549,250.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_mati_t5_1.jpg,Galaxy S23 Ultra,2026:10:24 12:11:42,0.006710671,80.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_mati_t5_2.jpg,Galaxy S23 Ultra,2026:10:24 12:11:43,0.004822879,125.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_menyala_t1_1.jpg,Galaxy S23 Ultra,2026:10:24 12:10:57,0.005105052,50.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_menyala_t1_2.jpg,Galaxy S23 Ultra,2026:10:24 12:10:58,0.005940877,50.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_menyala_t2_1.jpg,Galaxy S23 Ultra,2026:10:24 12:11:02,0.006765403,50.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_menyala_t2_2.jpg,Galaxy S23 Ultra,2026:10:24 12:11:03,0.006783746,50.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_menyala_t3_1.jpg,Galaxy S23 Ultra,2026:10:24 12:11:05,0.002783549,125.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_menyala_t3_2.jpg,Galaxy S23 Ultra,2026:10:24 12:11:06,0.002783549,200.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_menyala_t4_1.jpg,Galaxy S23 Ultra,2026:10:24 12:11:10,0.006710671,64.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_menyala_t4_2.jpg,Galaxy S23 Ultra,2026:10:24 12:11:11,0.0083337,50.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_menyala_t5_1.jpg,Galaxy S23 Ultra,2026:10:24 12:11:15,0.0083337,50.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_buka_menyala_t5_2.jpg,Galaxy S23 Ultra,2026:10:24 12:11:15,0.0083337,50.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_mati_t1_1.jpg,Galaxy S23 Ultra,2026:10:24 12:12:14,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_mati_t1_2.jpg,Galaxy S23 Ultra,2026:10:24 12:12:15,0.037756276,1250.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_mati_t2_1.jpg,Galaxy S23 Ultra,2026:10:24 12:12:19,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_mati_t2_2.jpg,Galaxy S23 Ultra,2026:10:24 12:12:20,0.04162186,1600.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_mati_t3_1.jpg,Galaxy S23 Ultra,2026:10:24 12:12:22,0.04162186,1600.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_mati_t3_2.jpg,Galaxy S23 Ultra,2026:10:24 12:12:23,0.04162186,1600.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_mati_t4_1.jpg,Galaxy S23 Ultra,2026:10:24 12:12:27,0.04162186,1600.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_mati_t4_2.jpg,Galaxy S23 Ultra,2026:10:24 12:12:28,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_mati_t5_1.jpg,Galaxy S23 Ultra,2026:10:24 12:12:31,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_mati_t5_2.jpg,Galaxy S23 Ultra,2026:10:24 12:12:32,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_menyala_t1_1.jpg,Galaxy S23 Ultra,2026:10:24 12:09:59,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_menyala_t1_2.jpg,Galaxy S23 Ultra,2026:10:24 12:10:00,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_menyala_t2_1.jpg,Galaxy S23 Ultra,2026:10:24 12:10:05,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_menyala_t2_2.jpg,Galaxy S23 Ultra,2026:10:24 12:10:06,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_menyala_t3_1.jpg,Galaxy S23 Ultra,2026:10:24 12:10:09,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_menyala_t3_2.jpg,Galaxy S23 Ultra,2026:10:24 12:10:10,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_menyala_t4_1.jpg,Galaxy S23 Ultra,2026:10:24 12:10:14,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_menyala_t4_2.jpg,Galaxy S23 Ultra,2026:10:24 12:10:15,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_menyala_t5_1.jpg,Galaxy S23 Ultra,2026:10:24 12:10:19,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas2_siang_tutup_menyala_t5_2.jpg,Galaxy S23 Ultra,2026:10:24 12:10:20,0.019982648,125.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_mati_t1_1.jpg,Galaxy S23 Ultra,2026:10:29 15:19:32,0.0166674,125.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_mati_t1_2.jpg,Galaxy S23 Ultra,2026:10:29 15:19:34,0.0166674,125.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_mati_t2_1.jpg,Galaxy S23 Ultra,2026:10:29 15:19:38,0.0166674,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_mati_t2_2.jpg,Galaxy S23 Ultra,2026:10:29 15:19:39,0.0166674,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_mati_t3_1.jpg,Galaxy S23 Ultra,2026:10:29 15:19:42,0.0166674,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_mati_t3_2.jpg,Galaxy S23 Ultra,2026:10:29 15:19:43,0.0166674,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_mati_t4_1.jpg,Galaxy S23 Ultra,2026:10:29 15:19:48,0.0166674,160.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_mati_t4_2.jpg,Galaxy S23 Ultra,2026:10:29 15:19:49,0.012922109,250.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_mati_t5_1.jpg,Galaxy S23 Ultra,2026:10:29 15:19:54,0.0166674,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_mati_t5_2.jpg,Galaxy S23 Ultra,2026:10:29 15:19:55,0.0166674,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_menyala_t1_1.jpg,Galaxy S23 Ultra,2026:10:29 15:20:10,0.019982648,50.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_menyala_t1_2.jpg,Galaxy S23 Ultra,2026:10:29 15:20:11,0.019982648,50.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_menyala_t2_1.jpg,Galaxy S23 Ultra,2026:10:29 15:20:16,0.019982648,64.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_menyala_t2_2.jpg,Galaxy S23 Ultra,2026:10:29 15:20:17,0.019982648,64.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_menyala_t3_1.jpg,Galaxy S23 Ultra,2026:10:29 15:20:19,0.019982648,64.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_menyala_t3_2.jpg,Galaxy S23 Ultra,2026:10:29 15:20:20,0.019982648,80.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_menyala_t4_1.jpg,Galaxy S23 Ultra,2026:10:29 15:20:25,0.017405328,64.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_menyala_t4_2.jpg,Galaxy S23 Ultra,2026:10:29 15:20:26,0.019982648,50.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_menyala_t5_1.jpg,Galaxy S23 Ultra,2026:10:29 15:20:31,0.019982648,80.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_buka_menyala_t5_2.jpg,Galaxy S23 Ultra,2026:10:29 15:20:32,0.019982648,80.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_mati_t1_1.jpg,Galaxy S23 Ultra,2026:10:29 15:18:28,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_mati_t1_2.jpg,Galaxy S23 Ultra,2026:10:29 15:18:29,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_mati_t2_1.jpg,Galaxy S23 Ultra,2026:10:29 15:18:34,0.04162186,1000.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_mati_t2_2.jpg,Galaxy S23 Ultra,2026:10:29 15:18:36,0.04162186,1000.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_mati_t3_1.jpg,Galaxy S23 Ultra,2026:10:29 15:18:38,0.04162186,1000.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_mati_t3_2.jpg,Galaxy S23 Ultra,2026:10:29 15:18:39,0.04162186,1250.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_mati_t4_1.jpg,Galaxy S23 Ultra,2026:10:29 15:18:43,0.04162186,1000.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_mati_t4_2.jpg,Galaxy S23 Ultra,2026:10:29 15:18:45,0.04162186,1000.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_mati_t5_1.jpg,Galaxy S23 Ultra,2026:10:29 15:18:50,0.04162186,800.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_mati_t5_2.jpg,Galaxy S23 Ultra,2026:10:29 15:18:51,0.04162186,800.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_menyala_t1_1.jpg,Galaxy S23 Ultra,2026:10:29 15:17:38,0.019982648,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_menyala_t1_2.jpg,Galaxy S23 Ultra,2026:10:29 15:17:40,0.019982648,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_menyala_t2_1.jpg,Galaxy S23 Ultra,2026:10:29 15:17:44,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_menyala_t2_2.jpg,Galaxy S23 Ultra,2026:10:29 15:17:46,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_menyala_t3_1.jpg,Galaxy S23 Ultra,2026:10:29 15:17:50,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_menyala_t3_2.jpg,Galaxy S23 Ultra,2026:10:29 15:17:51,0.019982648,160.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_menyala_t4_1.jpg,Galaxy S23 Ultra,2026:10:29 15:17:57,0.019982648,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_menyala_t4_2.jpg,Galaxy S23 Ultra,2026:10:29 15:17:59,0.019982648,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_menyala_t5_1.jpg,Galaxy S23 Ultra,2026:10:29 15:18:04,0.019982648,200.0,2.2,13.0,0.0,False
+bisma_kelas3_sore_tutup_menyala_t5_2.jpg,Galaxy S23 Ultra,2026:10:29 15:18:06,0.019982648,200.0,2.2,13.0,0.0,False

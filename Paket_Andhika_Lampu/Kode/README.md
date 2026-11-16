@@ -8,10 +8,12 @@ Semua perintah dijalankan dari folder `Kode/`.
 | --- | --- |
 | `preprocess.py` | Merapikan foto mentah: HEIC jadi JPG, perbaiki orientasi, buang EXIF/GPS, resize 1024 px, buang duplikat. Menghasilkan `data_proses/*.jpg`, `metadata.csv`, `statistik.csv` |
 | `ruang.csv` | Nomor ruang tiap sesi (dibaca `preprocess.py`) |
-| `eda.ipynb` | Analisis data: jumlah foto, contoh foto, kecerahan, histogram V dan L, foto bermasalah (`data_proses/foto_bermasalah.csv`) |
+| `eda.ipynb` | Analisis data: jumlah foto, contoh foto, kecerahan, histogram V dan L, foto bermasalah (`data_proses/foto_bermasalah.csv`), audit data mentah dan EXIF (`data_proses/exif_ringkas.csv`), perbedaan antar orang/kamera, waktu dan split, kandidat lampu tak terlihat (`data_proses/kandidat_lampu_tak_terlihat.csv`, kolom `lampu_terlihat` diisi manual) |
 | `baseline_pcd.ipynb` | Patokan: aturan ambang satu fitur (kecerahan, rasio terang, blob). Menghasilkan `data_proses/fitur_baseline.csv` |
 | `pcd_eksplorasi.ipynb` | Perbandingan variasi PCD (ruang warna, gamma, CLAHE, Gaussian, Median, Otsu, adaptive, morfologi, ukuran ROI) dengan evaluasi latih, val, uji |
 | `pcd.py` | Pipeline PCD terpilih: fungsi `pcd(img_bgr)` (mask lampu) dan `hitung_fitur_pcd(img_bgr)` (fitur ringkas). Dipanggil oleh skrip dan notebook lain, tidak dijalankan langsung |
+| `pcd_eksplorasi2.ipynb` | Eksplorasi lanjutan sesuai saran dosen: sapuan threshold HSV dan LAB, brightness dan histogram ROI, gamma (tetap dan adaptif), top-hat, ablation connected components, fitur tambahan dan ML. Putaran 2 dari temuan EDA: ROI per kamera, koreksi eksposur, hysteresis, warna blob. Protokol: seleksi dengan LORO, uji dibekukan, bootstrap berkelompok |
+| `pcd_v2.py` | Blok bangunan PCD dan `pcd_v2()` (sama dengan `pcd()` bila opsi mati; opsi `gamma_adaptif`, `aspek_max`, `inti_min`), serta `hitung_fitur_pcd_v2()` (9 fitur untuk Eksperimen A). `pcd.py` tetap pipeline resmi |
 | `generate_m1_deliverables.py` | Membuat `data_proses/raw/`, `data_proses/pcd/` (mask PNG), serta kolom `split` dan `file_pcd` di `metadata.csv` |
 
 ## Urutan menjalankan

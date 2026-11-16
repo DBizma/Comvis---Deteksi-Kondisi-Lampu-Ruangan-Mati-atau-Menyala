@@ -1,0 +1,16 @@
+file,nama,sesi,ruang,tirai,focal35,rasio_plafon,lampu_terlihat,catatan
+bisma_kelas1_pagi_tutup_menyala_t3_1.jpg,bisma,kelas_1_pagi,3.14,tutup,13.0,8e-05,1,lampu terlihat; di bawah garis ROI 30%
+bisma_kelas1_pagi_buka_menyala_t1_1.jpg,bisma,kelas_1_pagi,3.14,buka,23.0,0.00021,1,"lampu terlihat di dalam ROI, strip tipis"
+bisma_kelas1_pagi_buka_menyala_t1_2.jpg,bisma,kelas_1_pagi,3.14,buka,23.0,0.00042,1,"lampu terlihat di dalam ROI, strip tipis"
+bisma_kelas1_pagi_tutup_menyala_t3_2.jpg,bisma,kelas_1_pagi,3.14,tutup,13.0,0.0012,1,lampu terlihat; di bawah garis ROI 30%
+bisma_kelas1_pagi_buka_menyala_t2_1.jpg,bisma,kelas_1_pagi,3.14,buka,23.0,0.00164,1,lampu terlihat; di bawah garis ROI 30%
+bisma_kelas2_siang_buka_menyala_t4_1.jpg,bisma,kelas_2_siang,3.15,buka,13.0,0.0,1,"lampu terlihat, redup, di sekitar garis ROI"
+bisma_kelas3_sore_tutup_menyala_t4_1.jpg,bisma,kelas_3_sore,3.14,tutup,13.0,0.0,1,lampu terlihat; di bawah garis ROI 30%
+bisma_kelas3_sore_buka_menyala_t3_1.jpg,bisma,kelas_3_sore,3.14,buka,13.0,0.00078,1,lampu terlihat; di bawah garis ROI 30%
+fahrezel_kelas1_pagi_buka_menyala_t2_2.jpg,fahrezel,kelas_1_pagi,3.12,buka,26.0,0.0,1,"lampu terlihat di dalam ROI, kecil"
+fahrezel_kelas2_siang_buka_menyala_t3_1.jpg,fahrezel,kelas_2_siang,3.14,buka,26.0,0.0,0,"plafon tidak masuk frame (dinding, papan tulis, TV)"
+fahrezel_kelas2_siang_buka_menyala_t3_2.jpg,fahrezel,kelas_2_siang,3.14,buka,26.0,0.0,0,"plafon tidak masuk frame (dinding, papan tulis, TV)"
+fahrezel_kelas3_sore_tutup_menyala_t3_1.jpg,fahrezel,kelas_3_sore,3.12,tutup,26.0,0.0,0,"plafon tidak masuk frame (dinding, papan tulis, TV)"
+fahrezel_kelas3_sore_tutup_menyala_t3_2.jpg,fahrezel,kelas_3_sore,3.12,tutup,26.0,0.0,0,"plafon tidak masuk frame (dinding, papan tulis, TV)"
+fahrezel_kelas3_sore_buka_menyala_t3_2.jpg,fahrezel,kelas_3_sore,3.12,buka,26.0,0.00049,0,"plafon tidak masuk frame (dinding, papan tulis, TV)"
+fahrezel_kelas3_sore_buka_menyala_t3_1.jpg,fahrezel,kelas_3_sore,3.12,buka,26.0,0.00094,0,"plafon tidak masuk frame (dinding, papan tulis, TV)"
