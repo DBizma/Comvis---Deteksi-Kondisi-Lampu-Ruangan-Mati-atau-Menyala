@@ -39,7 +39,7 @@ latih 240 foto (12 foto pengecoh tidak dipakai), validasi 40 foto (Andhika sore)
 | C2: mask PCD | 0,79 / 0,81 | 0,80 / 0,82 (±0,01) |
 | C3: V + mask | 0,78 / 0,79 | 0,84 / 0,83 (±0,01) |
 
-Kesimpulan sementara: B terbaik. Input PCD belum membantu CNN. Usulan input C untuk Progress 3: C3.
+Kesimpulan sementara: B terbaik. Input PCD belum membantu CNN. Input Eksperimen C yang dipakai: **C3** (terbaik di antara opsi C dan paling stabil antar seed).
 
 ## Cara menjalankan
 
