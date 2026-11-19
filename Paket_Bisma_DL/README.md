@@ -52,3 +52,10 @@ python Paket_Bisma_DL/Kode/evaluasi_pcd_f1.py
 ```
 
 Bobot ImageNet diunduh otomatis oleh Keras saat pertama kali dijalankan. Hasil fine-tune bisa sedikit berbeda antar komputer.
+
+## Progress 3
+- `Progress3/`: Eksperimen B dan C final (MobileNetV2 dan EfficientNetB0, 5 seed), ablasi input V saja, perbandingan A/B/C (McNemar, per kondisi, voting), gambar CAM. `a_final.py` butuh `tuning_alternatif_m2.py` dan `hasil_m2_alternatif/` dari branch `fahrezel/eksperimen-ml`.
+- `Demo/`: aplikasi web Gradio (`python app.py`) untuk uji foto baru dengan model A, B, C.
+- `PPT_Progress3/`: deck, naskah, glosarium, dan penjelasan alur Progress 3.
+
+Ringkasan hasil (130 foto uji): A 0,915; B 0,87 ± 0,03 (rata-rata 5 model 0,89); C 0,84 ± 0,02 (rata-rata 5 model 0,85).

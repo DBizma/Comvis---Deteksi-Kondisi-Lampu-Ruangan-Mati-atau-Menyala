@@ -1,0 +1,13 @@
+waktu,tirai,label,A,B,C3
+pagi,buka,mati,0.8,1.0,0.8
+pagi,buka,menyala,0.9,0.8,1.0
+pagi,tutup,mati,1.0,1.0,0.8
+pagi,tutup,menyala,1.0,1.0,1.0
+siang,buka,mati,1.0,1.0,1.0
+siang,buka,menyala,0.8,0.8,0.8
+siang,tutup,mati,0.9,0.7,0.6
+siang,tutup,menyala,1.0,1.0,0.8
+sore,buka,mati,0.8,0.8,1.0
+sore,buka,menyala,1.0,0.8,0.6
+sore,tutup,mati,1.0,1.0,1.0
+sore,tutup,menyala,0.8,0.8,0.8
