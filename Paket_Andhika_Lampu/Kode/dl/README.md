@@ -15,8 +15,12 @@ latih 240 foto (pengecoh tidak dipakai), validasi 40 foto (Andhika sore), uji 13
 | `a_final.py` | Reproduksi model A (WeightedKNN PCD9 + EXIF hasil tuning M2) dan simpan untuk demo. Butuh `tuning_alternatif_m2.py` dan `hasil_m2_*` dari branch `fahrezel/eksperimen-ml` |
 | `analisis.py` | Tabel utama, akurasi per kondisi, McNemar, overlap salah, voting |
 | `fig_final.py` | Gambar contoh berhasil/gagal (CAM) dan confusion matrix, ditulis ke `./fig` |
+| `p3_dl_warna.py` | C berwarna (23 Nov): B, C3, CS (diredupkan di luar mask), C4 (RGB + mask 4 kanal) dengan MobileNetV2 |
+| `bandingkan.py`, `antre.sh` | Perbandingan backbone (ResNet50, MobileNetV2, DenseNet121, ConvNeXt-Tiny, EfficientNetB0) untuk B dan C4, head-only vs fine-tune |
+| `rekap.py` | Rekap hasil backbone ke `rekap.csv` + McNemar vs A |
+| `Analisis_M3_Progress3.ipynb` | Notebook analisis akhir Progress 3 (tabel A/B/C, backbone, ablasi, per kondisi, McNemar, CAM) |
 
-Hasil: `../../hasil_m3/progress2/` dan `../../hasil_m3/progress3/`. Demo: `../../Demo/`.
+Hasil: `../../hasil_m3/progress2/` dan `../../hasil_m3/progress3/` (termasuk `banding_backbone/` dan `C_berwarna/`). Demo: `../../Demo/` (model demo dilatih dengan `latih_resnet_demo.py` dan `latih_resnet_C4_demo.py`).
 
 ## Cara menjalankan
 
