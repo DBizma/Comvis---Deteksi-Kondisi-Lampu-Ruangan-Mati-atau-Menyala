@@ -1,4 +1,4 @@
-"""Inferensi deteksi lampu ruangan: A (PCD + fitur + WeightedKNN), B (foto mentah + MobileNetV2), C (PCD + MobileNetV2)."""
+"""Inferensi deteksi lampu ruangan (versi 23 Nov): A (PCD + fitur + WeightedKNN), B (foto mentah + ResNet50), C (foto RGB + mask PCD 4 kanal + ResNet50)."""
 import os, glob, sys
 os.environ.setdefault('TF_CPP_MIN_LOG_LEVEL', '3')
 import warnings
@@ -39,29 +39,35 @@ def input_B(bgr):
     return cv2.resize(cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB), (S, S), interpolation=cv2.INTER_AREA)
 
 
-def input_C3(bgr):
-    v = cv2.cvtColor(bgr, cv2.COLOR_BGR2HSV)[..., 2]
-    mk = pcd(bgr)
-    vr = v.copy()
-    vr[int(bgr.shape[0] * 0.3):] = 0
-    return cv2.resize(np.dstack([v, mk, vr]), (S, S), interpolation=cv2.INTER_AREA)
+def input_C4(bgr):
+    """RGB + mask PCD sebagai kanal ke-4 (warna tidak dibuang)."""
+    return cv2.resize(np.dstack([cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB), pcd(bgr)]), (S, S), interpolation=cv2.INTER_AREA)
+
+
+# preprocessing bawaan tiap backbone (sama dengan saat latih)
+PREP = {'resnet50': lambda x: x[..., ::-1] - np.array([103.939, 116.779, 123.68], 'float32'),
+        'mnv2': lambda x: x / 127.5 - 1}
+MODEL_DL = {'B': 'resnet50_B', 'C': 'resnet50_C4'}
 
 
 class Detektor:
     def __init__(self, folder=os.path.join(DIR, 'models')):
         self.A = joblib.load(os.path.join(folder, 'model_A_wknn.joblib'))
         self.dl = {}
-        for exp in ['B', 'C3']:
+        for exp, nama in MODEL_DL.items():
             self.dl[exp] = []
-            for p in sorted(glob.glob(os.path.join(folder, f'fitur_mnv2_{exp}_s*.keras'))):
+            for p in sorted(glob.glob(os.path.join(folder, f'fitur_{nama}_s*.keras'))):
                 h = np.load(p.replace('fitur_', 'head_').replace('.keras', '.npz'))
-                self.dl[exp].append((keras.models.load_model(p, compile=False), h['w'], float(h['b'][0])))
+                ad = (h['adaptor_w'], h['adaptor_b']) if 'adaptor_w' in h else None   # adaptor 1x1: 4 kanal -> 3 kanal
+                self.dl[exp].append((keras.models.load_model(p, compile=False), h['w'], float(h['b'][0]), ad))
 
     def _dl(self, exp, x):
-        x = x.astype('float32')[None] / 127.5 - 1
+        x = x.astype('float32')
+        prep = PREP[MODEL_DL[exp].split('_')[0]]
         probs, cams = [], []
-        for fitur, w, b in self.dl[exp]:
-            A = fitur(x, training=False).numpy()[0]          # 7x7x1280
+        for fitur, w, b, ad in self.dl[exp]:
+            xi = prep(x @ ad[0] + ad[1] if ad is not None else x)[None]
+            A = fitur(xi, training=False).numpy()[0]          # 7x7xK (peta fitur terakhir)
             logit = A.mean((0, 1)) @ w + b
             probs.append(1 / (1 + np.exp(-logit)))
             cams.append(A @ w)                                # CAM: kontribusi tiap area ke skor "menyala"
@@ -74,9 +80,9 @@ class Detektor:
         f['log2_exposure_s'] = np.log2(shutter) if shutter else np.nan
         pA = float(self.A['model'].predict_proba(pd.DataFrame([f])[self.A['columns']])[0, 1])
         pB, camB = self._dl('B', input_B(bgr))
-        pC, camC = self._dl('C3', input_C3(bgr))
+        pC, camC = self._dl('C', input_C4(bgr))
         return dict(bgr=bgr, mask=pcd(bgr), iso=iso, shutter=shutter,
-                    prob={'A': pA, 'B': pB, 'C3': pC}, cam={'B': camB, 'C3': camC})
+                    prob={'A': pA, 'B': pB, 'C': pC}, cam={'B': camB, 'C': camC})
 
 
 def overlay_cam(bgr, cam, prob):

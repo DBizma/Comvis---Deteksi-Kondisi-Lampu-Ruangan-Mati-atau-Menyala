@@ -15,3 +15,6 @@ __pycache__/
 Thumbs.db
 .vscode/
 .idea/
+
+# Model demo ResNet50 (95 MB per file, terlalu besar untuk git)
+Paket_Andhika_Lampu/Demo/models/fitur_resnet50_*.keras
