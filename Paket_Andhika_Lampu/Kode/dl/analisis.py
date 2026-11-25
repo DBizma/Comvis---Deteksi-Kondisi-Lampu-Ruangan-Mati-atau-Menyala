@@ -1,7 +1,9 @@
-import pandas as pd, numpy as np, json
+import os, pandas as pd, numpy as np, json
+K=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))  # folder Paket_Andhika_Lampu
+os.chdir(os.path.join(K,'hasil_m3','progress3'))  # baca/tulis CSV hasil Progress 3
 from sklearn.metrics import accuracy_score as acc, f1_score as f1, confusion_matrix
 from scipy.stats import binomtest
-M=pd.read_csv('/home/user/repo/Paket_Andhika_Lampu/data_proses/metadata.csv')
+M=pd.read_csv(os.path.join(K,'data_proses','metadata.csv'))
 A=pd.read_csv('prob_A.csv'); D=pd.read_csv('prob_mnv2.csv')
 d=D.merge(A[['file','A']],on='file').merge(M[['file','kategori','waktu','tirai','label','ruang','nama']],on='file')
 for e in ['B','C3']:

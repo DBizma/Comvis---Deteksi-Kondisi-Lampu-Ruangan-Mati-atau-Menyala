@@ -1,5 +1,5 @@
 """Inferensi deteksi lampu ruangan: A (PCD + fitur + WeightedKNN), B (foto mentah + MobileNetV2), C (PCD + MobileNetV2)."""
-import os, glob
+import os, glob, sys
 os.environ.setdefault('TF_CPP_MIN_LOG_LEVEL', '3')
 import warnings
 warnings.filterwarnings("ignore", message="The structure of")
@@ -11,6 +11,7 @@ try:
 except ImportError:
     pass
 import keras
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'Kode'))  # pcd.py, pcd_v2.py milik M1
 from pcd import pcd
 from pcd_v2 import hitung_fitur_pcd_v2
 

@@ -8,12 +8,12 @@ import tensorflow as tf
 from tensorflow import keras
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, f1_score, confusion_matrix
-ROOT = Path(__file__).resolve().parents[2]  # root repo
-sys.path.insert(0, str(ROOT / 'Paket_Andhika_Lampu' / 'Kode'))
+K = Path(__file__).resolve().parents[2]  # folder Paket_Andhika_Lampu
+sys.path.insert(0, str(K / 'Kode'))
 from pcd import pcd
-D = str(ROOT / 'Paket_Andhika_Lampu' / 'data_proses')
-OUT = Path(__file__).resolve().parents[1] / 'hasil'
-OUT.mkdir(exist_ok=True)
+D = str(K / 'data_proses')
+OUT = K / 'hasil_m3' / 'progress2'
+OUT.mkdir(parents=True, exist_ok=True)
 m=pd.read_csv(f'{D}/metadata.csv'); m=m[m.kategori!='pengecoh'].reset_index(drop=True)
 y=(m.label=='menyala').astype(int).values
 S=224

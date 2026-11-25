@@ -6,9 +6,9 @@ os.environ['TF_CPP_MIN_LOG_LEVEL']='3'
 import tensorflow as tf
 from tensorflow import keras
 from sklearn.metrics import accuracy_score, f1_score
-K=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','Paket_Andhika_Lampu')
+K=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))  # folder Paket_Andhika_Lampu
 sys.path.insert(0, f'{K}/Kode'); from pcd import pcd
-D=f'{K}/data_proses'; OUT=os.path.join(os.path.dirname(os.path.abspath(__file__)),'hasil')
+D=f'{K}/data_proses'; OUT=os.path.join(K,'hasil_m3','progress3'); os.makedirs(OUT,exist_ok=True)
 ARCH=sys.argv[1]  # mnv2 | effb0
 SEEDS=range(int(sys.argv[2]) if len(sys.argv)>2 else 5)
 m=pd.read_csv(f'{D}/metadata.csv'); m=m[m.kategori!='pengecoh'].reset_index(drop=True)
@@ -19,9 +19,7 @@ def inp_C3(img):
     v=cv2.cvtColor(img, cv2.COLOR_BGR2HSV)[...,2]; mk=pcd(img)
     vr=v.copy(); vr[int(img.shape[0]*0.3):]=0
     return np.dstack([v,mk,vr])
-def inp_V(img):
-    v=cv2.cvtColor(img, cv2.COLOR_BGR2HSV)[...,2]; return np.dstack([v,v,v])
-INP={'V':inp_V}
+INP={'B':inp_B,'C3':inp_C3}
 def X_of(name):
     f=f'{OUT}/X_{name}.npy'
     if os.path.exists(f): return np.load(f)
@@ -56,7 +54,7 @@ for name in INP:
         r=dict(arch=ARCH,input=name,seed=seed,val_acc=accuracy_score(y[va],pv),val_f1=f1_score(y[va],pv),
                train_acc=accuracy_score(y[tr],(p[tr]>0.5).astype(int)),test_acc=accuracy_score(y[te],pt),test_f1=f1_score(y[te],pt),menit=(time.time()-t)/60)
         rows.append(r); print(r,flush=True)
-        if False: mdl.save(f'{OUT}/model_{ARCH}_{name}_s{seed}.keras')
-        pd.DataFrame(rows).to_csv(f'{OUT}/hasil_{ARCH}_V.csv',index=False)
-        pr=pd.DataFrame(prob); pr.insert(0,'file',m.file); pr.insert(1,'split',sp); pr.insert(2,'y',y); pr.to_csv(f'{OUT}/prob_{ARCH}_V.csv',index=False)
+        if ARCH=='mnv2': mdl.save(f'{OUT}/model_{ARCH}_{name}_s{seed}.keras')
+        pd.DataFrame(rows).to_csv(f'{OUT}/hasil_{ARCH}.csv',index=False)
+        pr=pd.DataFrame(prob); pr.insert(0,'file',m.file); pr.insert(1,'split',sp); pr.insert(2,'y',y); pr.to_csv(f'{OUT}/prob_{ARCH}.csv',index=False)
 print('SELESAI',flush=True)

@@ -1,11 +1,13 @@
-import sys, cv2, numpy as np, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+import os, sys, cv2, numpy as np, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 from sklearn.metrics import confusion_matrix
-sys.path.insert(0,'/home/user/demo')
+K=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))  # folder Paket_Andhika_Lampu
+sys.path.insert(0,os.path.join(K,'Demo')); sys.path.insert(0,os.path.join(K,'Kode'))
 from lampu import Detektor, overlay_cam, overlay_mask
 plt.rcParams['font.family']='DejaVu Sans'
-R='/home/user/repo/Paket_Andhika_Lampu/data_proses/raw/'
-te=pd.read_csv('prediksi_uji_semua.csv').set_index('file')
+R=os.path.join(K,'data_proses','raw')+os.sep
+os.makedirs('fig',exist_ok=True)  # gambar ditulis ke ./fig (tidak dikomit)
+te=pd.read_csv(os.path.join(K,'hasil_m3','progress3','prediksi_uji_semua.csv')).set_index('file')
 det=Detektor()
 def panel(files, out):
     fig,ax=plt.subplots(len(files),4,figsize=(13,3.05*len(files)))

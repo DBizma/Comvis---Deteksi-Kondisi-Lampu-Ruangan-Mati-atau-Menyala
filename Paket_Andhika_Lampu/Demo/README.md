@@ -22,7 +22,7 @@ python -c "from lampu import Detektor; print(Detektor().prediksi('contoh/fahreze
 ## Isi folder
 - app.py: tampilan web (Gradio)
 - lampu.py: baca foto, PCD, fitur, prediksi A/B/C, CAM
-- pcd.py, pcd_v2.py: pipeline PCD dari M1
+- PCD memakai `pcd.py` dan `pcd_v2.py` dari `../Kode/` (milik M1), tidak disalin
 - models/: model A (joblib) dan 5+5 model MobileNetV2 (fitur .keras + bobot lapisan akhir .npz)
 - contoh/: 4 foto uji untuk dicoba
 
