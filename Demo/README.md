@@ -11,7 +11,7 @@ Keputusan akhir = suara terbanyak tiga model bila foto punya EXIF (uji 0,946). B
 ## Cara menjalankan
 
 Pindah folder terminal ke dalam folder demo dan lakukan
-cd .\Paket_Andhika_Lampu\Demo\
+cd .\Demo\
 Lalu install
 
 ```
@@ -32,7 +32,7 @@ python -c "from lampu import Detektor; print(Detektor().prediksi('contoh/fahreze
 - app.py: tampilan web (Gradio)
 - lampu.py: baca foto, PCD, fitur, prediksi A/B/C, CAM
 - PCD memakai `pcd.py` dan `pcd_v2.py` dari `../Kode/` (milik M1), tidak disalin
-- models/: model A (joblib) dan 5+5 model ResNet50 (fitur .keras + bobot lapisan akhir .npz). File `fitur_resnet50_*.keras` (95 MB per file) tidak masuk git, salin manual dari Drive/laptop.
-- contoh/: 4 foto uji untuk dicoba
+- models/: model A (joblib) dan 5+5 model ResNet50 (fitur .keras + bobot lapisan akhir .npz). File `fitur_resnet50_*.keras` (95 MB per file) terlalu besar untuk git; buat ulang dengan `python latih_resnet_demo.py` dan `python latih_resnet_C4_demo.py` (sekitar 5 model per eksperimen).
+- contoh/: 13 foto uji (data uji Fahrezel, GPS sudah dihapus) untuk dicoba, termasuk satu kasus sulit (zz_kasus_sulit_...)
 
 Catatan: model A dibuat dengan scikit-learn 1.9.1, sebaiknya versi sama. Foto dari WhatsApp biasanya tanpa EXIF, akurasi A turun (0,81 di data uji).

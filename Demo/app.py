@@ -48,7 +48,7 @@ with gr.Blocks(title='Deteksi Lampu Ruangan') as demo:
         cb = gr.Image(label='CAM model B')
         cc = gr.Image(label='CAM model C')
     if contoh:
-        gr.Examples(contoh, inputs=foto)
+        gr.Examples(contoh, inputs=foto, examples_per_page=len(contoh))
     foto.change(jalan, foto, [tabel, m, cb, cc, info])
 
 if __name__ == '__main__':

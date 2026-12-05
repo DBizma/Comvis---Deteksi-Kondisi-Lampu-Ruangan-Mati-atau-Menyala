@@ -10,11 +10,11 @@ Jalankan dari root repo dengan Python 3.13. Hasil tersimpan memakai
 scikit-learn 1.7.2 dan Optuna 4.9.0.
 
 ```powershell
-python -m pip install -r Paket_Andhika_Lampu/Kode/requirements_tuning.txt
-python Paket_Andhika_Lampu/Kode/eksperimen_a.py
-python Paket_Andhika_Lampu/Kode/eksperimen_fitur_exif.py
-python Paket_Andhika_Lampu/Kode/finetune_m2.py
-python Paket_Andhika_Lampu/Kode/tuning_alternatif_m2.py
+python -m pip install -r Kode/requirements_tuning.txt
+python Kode/eksperimen_a.py
+python Kode/eksperimen_fitur_exif.py
+python Kode/finetune_m2.py
+python Kode/tuning_alternatif_m2.py
 ```
 
 Urutan di atas membuat hasil dari baseline sampai tuning. Skrip memakai lokasi
@@ -76,8 +76,8 @@ dan ruang 3.14 muncul di train/test. Konfirmasi pada foto baru masih diperlukan.
 ## Prediksi dan pengujian
 
 ```powershell
-python Paket_Andhika_Lampu/Kode/prediksi_m2.py "C:/foto/ruangan.jpg"
-python -m pytest Paket_Andhika_Lampu/Kode -q
+python Kode/prediksi_m2.py "C:/foto/ruangan.jpg"
+python -m pytest Kode -q
 ```
 
 Perintah prediksi memakai model baseline pilihan validasi. Model alternatif

@@ -1,7 +1,7 @@
 import os, sys, cv2, numpy as np, pandas as pd, matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 from sklearn.metrics import confusion_matrix
-K=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))  # folder Paket_Andhika_Lampu
+K=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))  # folder root repo
 sys.path.insert(0,os.path.join(K,'Demo')); sys.path.insert(0,os.path.join(K,'Kode'))
 from lampu import Detektor, overlay_cam, overlay_mask
 plt.rcParams['font.family']='DejaVu Sans'

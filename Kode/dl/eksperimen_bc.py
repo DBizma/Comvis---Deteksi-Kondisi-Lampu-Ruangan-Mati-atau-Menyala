@@ -8,7 +8,7 @@ import tensorflow as tf
 from tensorflow import keras
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, f1_score, confusion_matrix
-K = Path(__file__).resolve().parents[2]  # folder Paket_Andhika_Lampu
+K = Path(__file__).resolve().parents[2]  # folder root repo
 sys.path.insert(0, str(K / 'Kode'))
 from pcd import pcd
 D = str(K / 'data_proses')

@@ -6,7 +6,7 @@ os.environ['TF_CPP_MIN_LOG_LEVEL']='3'
 import tensorflow as tf
 from tensorflow import keras
 from sklearn.metrics import accuracy_score, f1_score
-K=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))  # folder Paket_Andhika_Lampu
+K=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))  # folder root repo
 sys.path.insert(0, f'{K}/Kode'); from pcd import pcd
 D=f'{K}/data_proses'; OUT=os.path.join(K,'hasil_m3','progress3'); os.makedirs(OUT,exist_ok=True)
 ARCH=sys.argv[1]  # mnv2 | effb0

@@ -1,5 +1,5 @@
 import os, sys, json, joblib, numpy as np, pandas as pd
-K=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))  # folder Paket_Andhika_Lampu
+K=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))  # folder root repo
 sys.path.insert(0,os.path.join(K,'Kode'))
 OUT=os.path.join(K,'hasil_m3','progress3')
 from tuning_alternatif_m2 import build_model

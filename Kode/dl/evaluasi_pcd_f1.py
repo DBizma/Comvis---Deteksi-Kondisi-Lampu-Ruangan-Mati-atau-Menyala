@@ -1,6 +1,6 @@
 import sys, numpy as np, pandas as pd, cv2
 from pathlib import Path
-K = Path(__file__).resolve().parents[2]  # folder Paket_Andhika_Lampu
+K = Path(__file__).resolve().parents[2]  # folder root repo
 sys.path.insert(0,str(K/'Kode'))
 from pcd import pcd
 from pcd_v2 import pcd_v2

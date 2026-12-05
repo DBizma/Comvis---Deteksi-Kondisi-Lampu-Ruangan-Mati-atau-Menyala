@@ -1,0 +1,10 @@
+varian,hanya_A_benar,hanya_varian_benar,p
+A final (fitur tersimpan),0,0,1.0
+A final (hitung ulang),0,0,1.0
+tanpa ROI (seluruh foto),28,6,0.00019512558355927467
+ROI 50%,18,5,0.010622024536132812
+tanpa morfologi,0,2,0.5
+tanpa saring luas blob,0,0,1.0
+tanpa PCD (statistik kecerahan global),21,7,0.012540951371192932
+EXIF saja,30,6,6.960169412195683e-05
+PCD9 saja (bobot EXIF 0),9,0,0.00390625

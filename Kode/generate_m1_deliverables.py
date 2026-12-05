@@ -14,7 +14,7 @@ from pcd import pcd
 
 DATA_DIR = Path("../data_proses")
 if not DATA_DIR.exists():
-    DATA_DIR = Path("Paket_Andhika_Lampu/data_proses")
+    DATA_DIR = Path("data_proses")
 
 RAW_DIR = DATA_DIR / "raw"
 PCD_DIR = DATA_DIR / "pcd"

@@ -1,6 +1,6 @@
 target-version = "py313"
 line-length = 88
-include = ["Paket_Andhika_Lampu/Kode/*.py"]
+include = ["Kode/*.py"]
 extend-exclude = ["pcd.py", "pcd_v2.py", "preprocess.py", "generate_m1_deliverables.py"]
 
 [lint]

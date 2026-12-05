@@ -12,7 +12,7 @@ latih 240 foto (pengecoh tidak dipakai), validasi 40 foto (Andhika sore), uji 13
 | `evaluasi_pcd_f1.py` | Akurasi dan F1 varian PCD dengan ambang dari data latih |
 | `p3_dl.py` | Progress 3: B dan C3 final, `python p3_dl.py mnv2` atau `effb0`, 5 seed |
 | `p3_dl_V.py` | Ablasi input V saja (tanpa warna, tanpa mask) |
-| `a_final.py` | Reproduksi model A (WeightedKNN PCD9 + EXIF hasil tuning M2) dan simpan untuk demo. Butuh `tuning_alternatif_m2.py` dan `hasil_m2_*` dari branch `fahrezel/eksperimen-ml` |
+| `a_final.py` | Reproduksi model A (WeightedKNN PCD9 + EXIF hasil tuning M2) dan simpan untuk demo. Memakai `../tuning_alternatif_m2.py` dan `../../hasil_m2_*` (M2) |
 | `analisis.py` | Tabel utama, akurasi per kondisi, McNemar, overlap salah, voting |
 | `fig_final.py` | Gambar contoh berhasil/gagal (CAM) dan confusion matrix, ditulis ke `./fig` |
 | `p3_dl_warna.py` | C berwarna (23 Nov): B, C3, CS (diredupkan di luar mask), C4 (RGB + mask 4 kanal) dengan MobileNetV2 |
@@ -27,10 +27,10 @@ Hasil: `../../hasil_m3/progress2/` dan `../../hasil_m3/progress3/` (termasuk `ba
 Dari root repo:
 
 ```
-pip install -r Paket_Andhika_Lampu/Kode/dl/requirements.txt
-python Paket_Andhika_Lampu/Kode/dl/p3_dl.py mnv2
-python Paket_Andhika_Lampu/Kode/dl/a_final.py
-python Paket_Andhika_Lampu/Kode/dl/analisis.py
+pip install -r Kode/dl/requirements.txt
+python Kode/dl/p3_dl.py mnv2
+python Kode/dl/a_final.py
+python Kode/dl/analisis.py
 ```
 
 Bobot ImageNet diunduh otomatis oleh Keras. Hasil fine-tune bisa sedikit berbeda antar komputer.
