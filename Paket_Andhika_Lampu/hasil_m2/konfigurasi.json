@@ -1,0 +1,60 @@
+{
+  "seed": 42,
+  "feature_version": "mask-v1",
+  "features": [
+    "rasio_lampu_plafon",
+    "jumlah_blob_lampu",
+    "rasio_blob_terbesar",
+    "rasio_blob_rerata",
+    "rasio_blob_std",
+    "extent_rerata",
+    "extent_maks",
+    "aspect_rerata",
+    "aspect_maks",
+    "lebar_relatif_maks",
+    "tinggi_relatif_maks",
+    "pusat_y_rerata",
+    "sebaran_x",
+    "rasio_kiri",
+    "rasio_tengah",
+    "rasio_kanan"
+  ],
+  "python": "3.13.7",
+  "sklearn": "1.7.2",
+  "numpy": "2.3.3",
+  "opencv": "4.13.0",
+  "metadata_sha256": "f9a0b8e326b8256612061b104ebfb4bcc5b0c43e20278f8cd6482b68ebb60d92",
+  "pcd_sha256": "ae4feea2a89d962006b445695b8597e5e0420773e6d7f449bbee64a6110feec0",
+  "split_counts": {
+    "train": 240,
+    "val": 40,
+    "test": 130
+  },
+  "excluded_pengecoh": 12,
+  "pemilihan": "F1 validasi, lalu accuracy validasi, lalu urutan kandidat tetap; tidak refit train+val",
+  "model_pilihan_validasi": "SVM",
+  "parameters": {
+    "SVM": {
+      "model__C": 0.1,
+      "model__class_weight": null,
+      "model__kernel": "linear"
+    },
+    "RandomForest": {
+      "model__class_weight": null,
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 1
+    },
+    "KNN": {
+      "model__n_neighbors": 3,
+      "model__p": 1,
+      "model__weights": "uniform"
+    }
+  },
+  "peringatan": [
+    "PCD M1 sudah dieksplorasi pada test ini; hasil bukan estimasi final independen.",
+    "Ruang 3.14 terdapat pada train dan test; pembagian bukan murni per ruang.",
+    "Validasi hanya 40 foto satu sesi/ruang; tuning dapat overfit validasi.",
+    "Close-up ikut eksperimen; hasil foto kelas dilaporkan terpisah.",
+    "Bercak pada mask bukan jumlah lampu fisik; mask kosong bukan bukti lampu mati."
+  ]
+}

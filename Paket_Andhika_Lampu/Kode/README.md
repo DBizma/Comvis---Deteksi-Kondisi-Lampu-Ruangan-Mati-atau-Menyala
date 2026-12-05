@@ -2,6 +2,12 @@
 
 Semua perintah dijalankan dari folder `Kode/`.
 
+## Tambahan M2 — Fitur & ML
+
+Eksperimen A (SVM, Random Forest, KNN) tersedia di `eksperimen_a_m2.ipynb`.
+Petunjuk menjalankan dan definisi fitur: [README_M2.md](README_M2.md).
+Hasil pelatihan dan analisis error tersedia di `../hasil_m2/`.
+
 ## Isi folder
 
 | File | Fungsi |

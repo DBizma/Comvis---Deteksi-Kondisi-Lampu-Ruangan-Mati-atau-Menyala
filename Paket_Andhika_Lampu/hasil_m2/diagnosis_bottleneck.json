@@ -1,0 +1,148 @@
+{
+  "mask_kosong_per_split_label": [
+    {
+      "split": "test",
+      "label": "mati",
+      "sum": 41,
+      "count": 65
+    },
+    {
+      "split": "test",
+      "label": "menyala",
+      "sum": 6,
+      "count": 65
+    },
+    {
+      "split": "train",
+      "label": "mati",
+      "sum": 98,
+      "count": 120
+    },
+    {
+      "split": "train",
+      "label": "menyala",
+      "sum": 14,
+      "count": 120
+    },
+    {
+      "split": "val",
+      "label": "mati",
+      "sum": 20,
+      "count": 20
+    },
+    {
+      "split": "val",
+      "label": "menyala",
+      "sum": 0,
+      "count": 20
+    }
+  ],
+  "mask_kosong_semua_fitur_nol": true,
+  "tabrakan_fitur_identik": {
+    "train": {
+      "n": 240,
+      "vektor_unik": 129,
+      "kelompok_berlabel_campur": 1,
+      "minimum_salah_classifier_deterministik_fitur_ini": 14,
+      "batas_atas_accuracy_empiris": 0.9416666666666667
+    },
+    "val": {
+      "n": 40,
+      "vektor_unik": 21,
+      "kelompok_berlabel_campur": 0,
+      "minimum_salah_classifier_deterministik_fitur_ini": 0,
+      "batas_atas_accuracy_empiris": 1.0
+    },
+    "test": {
+      "n": 130,
+      "vektor_unik": 84,
+      "kelompok_berlabel_campur": 1,
+      "minimum_salah_classifier_deterministik_fitur_ini": 6,
+      "batas_atas_accuracy_empiris": 0.9538461538461538
+    },
+    "semua": {
+      "n": 410,
+      "vektor_unik": 232,
+      "kelompok_berlabel_campur": 1,
+      "minimum_salah_classifier_deterministik_fitur_ini": 20,
+      "batas_atas_accuracy_empiris": 0.9512195121951219
+    }
+  },
+  "pemilihan_validasi": [
+    {
+      "model": "KNN",
+      "kandidat": 16,
+      "kandidat_f1_sempurna": 16,
+      "min_f1": 1.0,
+      "max_f1": 1.0
+    },
+    {
+      "model": "RandomForest",
+      "kandidat": 18,
+      "kandidat_f1_sempurna": 18,
+      "min_f1": 1.0,
+      "max_f1": 1.0
+    },
+    {
+      "model": "SVM",
+      "kandidat": 12,
+      "kandidat_f1_sempurna": 12,
+      "min_f1": 1.0,
+      "max_f1": 1.0
+    }
+  ],
+  "error_berdasarkan_mask": [
+    {
+      "model": "KNN",
+      "mask_kosong": false,
+      "n": 83,
+      "salah": 18
+    },
+    {
+      "model": "KNN",
+      "mask_kosong": true,
+      "n": 47,
+      "salah": 6
+    },
+    {
+      "model": "RandomForest",
+      "mask_kosong": false,
+      "n": 83,
+      "salah": 24
+    },
+    {
+      "model": "RandomForest",
+      "mask_kosong": true,
+      "n": 47,
+      "salah": 6
+    },
+    {
+      "model": "SVM",
+      "mask_kosong": false,
+      "n": 83,
+      "salah": 24
+    },
+    {
+      "model": "SVM",
+      "mask_kosong": true,
+      "n": 47,
+      "salah": 6
+    }
+  ],
+  "kesalahan_bersama_semua_model": 22,
+  "kesamaan_prediksi_svm_rf": false,
+  "korelasi_lebih_095_train": [
+    {
+      "fitur_1": "extent_rerata",
+      "fitur_2": "extent_maks",
+      "r_abs": 0.9626352755968522
+    }
+  ],
+  "unit_data": {
+    "foto_eksperimen": 410,
+    "foto_kelas": 360,
+    "grup_dua_ulangan_kelas": 180,
+    "ruang_kelas": 5
+  },
+  "definisi": "Audit deskriptif seluruh 410 foto eksperimen. Batas empiris hanya untuk fitur identik pada data teramati, bukan batas F1/populasi. Tidak melatih atau mengubah model."
+}

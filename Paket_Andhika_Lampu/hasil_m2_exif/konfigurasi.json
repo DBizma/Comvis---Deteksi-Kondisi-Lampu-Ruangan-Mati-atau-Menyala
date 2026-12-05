@@ -1,0 +1,106 @@
+{
+  "protocol": "LORO foto kelas train saja: mean F1 antar ruang, mean accuracy, urutan kandidat tetap; refit train 240 termasuk close-up; val/test tidak untuk seleksi.",
+  "cv_rows": 200,
+  "cv_rooms": [
+    "3.14",
+    "3.15",
+    "3.17"
+  ],
+  "split_counts": {
+    "train": 240,
+    "test": 130,
+    "val": 40
+  },
+  "feature_sets": {
+    "Mask16": [
+      "mask16__rasio_lampu_plafon",
+      "mask16__jumlah_blob_lampu",
+      "mask16__rasio_blob_terbesar",
+      "mask16__rasio_blob_rerata",
+      "mask16__rasio_blob_std",
+      "mask16__extent_rerata",
+      "mask16__extent_maks",
+      "mask16__aspect_rerata",
+      "mask16__aspect_maks",
+      "mask16__lebar_relatif_maks",
+      "mask16__tinggi_relatif_maks",
+      "mask16__pusat_y_rerata",
+      "mask16__sebaran_x",
+      "mask16__rasio_kiri",
+      "mask16__rasio_tengah",
+      "mask16__rasio_kanan"
+    ],
+    "PCD9": [
+      "pcd9__rasio_lampu_plafon",
+      "pcd9__rasio_v240",
+      "pcd9__rasio_v250",
+      "pcd9__jumlah_blob",
+      "pcd9__luas_blob_terbesar",
+      "pcd9__aspek_median",
+      "pcd9__v_persentil_995",
+      "pcd9__a_terang",
+      "pcd9__b_terang"
+    ],
+    "EXIF2": [
+      "log2_iso",
+      "log2_exposure_s"
+    ],
+    "EXIF5": [
+      "log2_iso",
+      "log2_exposure_s",
+      "exif_fnum",
+      "exif_focal35",
+      "exif_bias_ev"
+    ],
+    "PCD9_EXIF2": [
+      "pcd9__rasio_lampu_plafon",
+      "pcd9__rasio_v240",
+      "pcd9__rasio_v250",
+      "pcd9__jumlah_blob",
+      "pcd9__luas_blob_terbesar",
+      "pcd9__aspek_median",
+      "pcd9__v_persentil_995",
+      "pcd9__a_terang",
+      "pcd9__b_terang",
+      "log2_iso",
+      "log2_exposure_s"
+    ],
+    "PCD9_EXIF5": [
+      "pcd9__rasio_lampu_plafon",
+      "pcd9__rasio_v240",
+      "pcd9__rasio_v250",
+      "pcd9__jumlah_blob",
+      "pcd9__luas_blob_terbesar",
+      "pcd9__aspek_median",
+      "pcd9__v_persentil_995",
+      "pcd9__a_terang",
+      "pcd9__b_terang",
+      "log2_iso",
+      "log2_exposure_s",
+      "exif_fnum",
+      "exif_focal35",
+      "exif_bias_ev"
+    ]
+  },
+  "seed": 42,
+  "sklearn": "1.7.2",
+  "missing_exif_rows_used": 1,
+  "selected_by_cv": {
+    "feature_set": "PCD9_EXIF2",
+    "model": "KNN"
+  },
+  "selected_by_set": {
+    "Mask16": "RandomForest",
+    "PCD9": "KNN",
+    "EXIF2": "KNN",
+    "EXIF5": "SVM",
+    "PCD9_EXIF2": "KNN",
+    "PCD9_EXIF5": "KNN"
+  },
+  "sha256": {
+    "metadata": "2d47b0200178de0e63afc639ef1f9572dbcad4602ef66da273c6b16559287df6",
+    "exif": "cc3366650a71ae5e7d561fb7ead28194ef1e6f532c8fd89a6a50b8c98bd01c21",
+    "pcd_v1": "ae4feea2a89d962006b445695b8597e5e0420773e6d7f449bbee64a6110feec0",
+    "pcd_v2": "da8b6382fd3ac41f7bc0707bbdafa3d23c0fffe18f3d083901b0beffefbb6ebf"
+  }
+}

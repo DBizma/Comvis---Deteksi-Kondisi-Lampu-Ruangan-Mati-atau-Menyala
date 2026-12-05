@@ -9,6 +9,31 @@ __pycache__/
 *$py.class
 .ipynb_checkpoints/
 .virtual_documents/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Konfigurasi lokal dan instruksi agen
+.env
+.env.*
+!.env.example
+!.env.*.example
+.agent/
+.agents/
+.codex/
+.claude/
+[Aa][Gg][Ee][Nn][Tt].[Mm][Dd]
+[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+.[Aa][Gg][Ee][Nn][Tt].[Mm][Dd]
+.[Aa][Gg][Ee][Nn][Tt][Ss].[Mm][Dd]
+CLAUDE.md
+GEMINI.md
+
+# Model bisa dibuat ulang dari skrip; tabel dan laporan tetap masuk Git
+**/hasil_m2*/models/
 
 # OS & IDE
 .DS_Store

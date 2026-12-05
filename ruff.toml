@@ -1,0 +1,13 @@
+target-version = "py313"
+line-length = 88
+include = ["Paket_Andhika_Lampu/Kode/*.py"]
+extend-exclude = ["pcd.py", "pcd_v2.py", "preprocess.py", "generate_m1_deliverables.py"]
+
+[lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[lint.isort]
+known-first-party = [
+    "m2_common", "fitur_m2", "pcd", "pcd_v2", "eksperimen_a",
+    "eksperimen_fitur_exif", "finetune_m2", "tuning_alternatif_m2",
+]

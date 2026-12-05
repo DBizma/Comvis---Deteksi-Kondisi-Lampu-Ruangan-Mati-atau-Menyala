@@ -1,0 +1,29 @@
+{
+  "selected": "WeightedKNN",
+  "optuna": "4.9.0",
+  "sampler": "TPESampler(seed=42), sequential",
+  "trials_per_method": 40,
+  "total_trials": 200,
+  "columns": [
+    "pcd9__rasio_lampu_plafon",
+    "pcd9__rasio_v240",
+    "pcd9__rasio_v250",
+    "pcd9__jumlah_blob",
+    "pcd9__luas_blob_terbesar",
+    "pcd9__aspek_median",
+    "pcd9__v_persentil_995",
+    "pcd9__a_terang",
+    "pcd9__b_terang",
+    "log2_iso",
+    "log2_exposure_s"
+  ],
+  "source_sha256": {
+    "metadata": "2d47b0200178de0e63afc639ef1f9572dbcad4602ef66da273c6b16559287df6",
+    "exif": "cc3366650a71ae5e7d561fb7ead28194ef1e6f532c8fd89a6a50b8c98bd01c21",
+    "pcd_v1": "ae4feea2a89d962006b445695b8597e5e0420773e6d7f449bbee64a6110feec0",
+    "pcd_v2": "da8b6382fd3ac41f7bc0707bbdafa3d23c0fffe18f3d083901b0beffefbb6ebf"
+  },
+  "feature_table_sha256": "4348b8af20476c3d6d78a4be6516519677a989c72bc5a0c7d21176aff8b49a4a",
+  "protocol": "Mean F1 LORO 200 foto kelas train (3 ruang), lalu mean accuracy. Refit 240 train. Val/test hanya evaluasi.",
+  "selection_warning": "Kombinasi fitur dan ruang pencarian dikembangkan setelah melihat test putaran sebelumnya; hasil tetap eksploratif."
+}

@@ -1,0 +1,14 @@
+# Versi yang digunakan untuk hasil M2 pada repositori ini (Python 3.13).
+# Versi aktual seluruh library dicatat di hasil_m2/konfigurasi.json.
+numpy
+pandas
+opencv-python
+pillow
+scikit-learn==1.7.2
+matplotlib
+joblib
+nbformat
+nbclient
+ipykernel
+pytest
+# Opsional untuk inferensi HEIC: pillow-heif
